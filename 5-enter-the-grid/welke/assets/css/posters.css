@@ -1,7 +1,64 @@
-.posters {
+.poster1 {
+  grid-area: poster1;
+  background-color: red;
+}
+
+.poster2 {
+  grid-area: poster2;
+  background-color: orangered;
+} 
+
+.poster3 {
+  grid-area: poster3;
+  background-color: orange;
+}
+
+.poster4 {
+  grid-area: poster4;
+  background-color: yellow;
+}
+
+.poster5 {
+  grid-area: poster5;
+  background-color: yellowgreen;
+}
+
+.poster6 {
+  grid-area: poster6;
+  background-color: greenyellow;
+}
+
+.poster7 {
+  grid-area: poster7;
+  background-color: green;
+}
+
+.poster8 {
+  grid-area: poster8;
+}
+
+.poster9 {
+  grid-area: poster9;
+}
+
+.poster10 {
+  grid-area: poster10;
+  background-color: blue;
+}
+
+.poster11 {
+  grid-area: poster11;
+  background-color:blueviolet
+}
+
+
+.container {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  grid-template-rows: repeat(4, 1fr);
   gap: 20px;
-  padding: 20px;
+  padding: 30px;
+  grid-template-areas:
+    "poster1 poster2 poster3 poster4 poster5"
+    "poster6 poster8 poster8 poster9 poster9"
+    "poster7 poster8 poster8 poster9 poster9"
+    "poster10 poster11 poster11 poster11 poster11";
 }
