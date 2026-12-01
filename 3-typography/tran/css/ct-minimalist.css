@@ -1,12 +1,29 @@
+/*======================================
+  MINIMALIST VIBE — CUSTOM STYLES
+=======================================*/
+.font__first-level {
+  font-family: var(--headingFontFamily);
+}
+
+.font__second-level {
+  font-family: var(--copyFontFamily);
+}
+
+/* I'm Keep the existing "STYLES BELOW ARE SPECIFIC TO THE STYLE GUIDE" section untouched below this point */
 /*
   When you complete this style guide, you will copy the following scope of the code below starting at the font import until the comment that states "STYLES BELOW ARE SPECIFIC TO THE STYLE GUIDE"
-*/
+
+  */  /* this is my import: 
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+AU+SA+Guides&display=swap');
+</style>
 
 /*============
   IMPORT FONTS
   1. Import your own fonts via https://fonts.google.com. Be sure to revise the family names in the CSS and in the HTML
 ==============*/
-@import url('https://fonts.googleapis.com/css2?family=Patua+One&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap');
+
 
 /*============
   COLOR SCHEME
@@ -35,58 +52,51 @@
 =============*/
 
 :root {
-  --backgroundColor: #f3faff;
-  --foregroundColor: #0d242f;
+  --backgroundColor: #fafafa;
+  --foregroundColor: #141414;
 
-  --primaryColor: #005687;
-  --primaryShade1: #e1f5fe;
-  --primaryShade2: #b3e5fc;
-  --primaryShade3: #4fc3f7;
-  --primaryShade4: #0288d1;
-  --primaryShade5: #186cb8;
+  /* Primary: Deep Slate */
+  --primaryColor: #1e293b;
+  --primaryShade1: #f8fafc;
+  --primaryShade2: #e2e8f0;
+  --primaryShade3: #94a3b8;
+  --primaryShade4: #475569;
+  --primaryShade5: #0f172a;
 
-  --secondaryColor: #f44336;
-  --secondaryShade1: #ffdde0;
-  --secondaryShade2: #ffcdd2;
-  --secondaryShade3: #ef9a9a;
-  --secondaryShade4: #d32f2f;
-  --secondaryShade5: #b71c1c;
+  /* Secondary: Muted Warm Rust */
+  --secondaryColor: #7c2d12;
+  --secondaryShade1: #fff7ed;
+  --secondaryShade2: #ffedd5;
+  --secondaryShade3: #fdba74;
+  --secondaryShade4: #9a3412;
+  --secondaryShade5: #431407;
 
-  --accentColor: #f1b211;
-  --accentShade1: #f9f1dc;
-  --accentShade2: #f4dea7;
-  --accentShade3: #f2cb69;
-  --accentShade4: #f0bb34;
-  --accentShade5: #b68300;
+  /* Accents: I Kept it subtle/neutral for minimalist */
 
-  --accent2Color: #009688;
-  --accent2Shade1: #e0f2f1;
-  --accent2Shade2: #b2dfdb;
-  --accent2Shade3: #64babe;
-  --accent2Shade4: #429499;
-  --accent2Shade5: #1d7b80;
+  /* Neutrals */
+  --neutralShade1: #ffffff;
+  --neutralShade2: #f5f5f5;
+  --neutralShade3: #e5e5e5;
+  --neutralShade4: #d4d4d4;
+  --neutralShade5: #737373;
+  --neutralShade6: #525252;
+  --neutralShade7: #262626;
+  --neutralShade8: #141414;
 
-  --neutralShade1: #f2f2f2;
-  --neutralShade2: #e8e9e9;
-  --neutralShade3: #d1d3d4;
-  --neutralShade4: #babdbf;
-  --neutralShade5: #808488;
-  --neutralShade6: #666a6d;
-  --neutralShade7: #4d5052;
-  --neutralShade8: #212122;
-
-  --grayColor: #999;
-  --lightGrayColor: #ddd;
+  --grayColor: #737373;
+  --lightGrayColor: #e5e5e5;
 
   /* Fonts */
-  --copyFontFamily: "Raleway", sans-serif;
-  --headingFontFamily: "Patua One", serif;
-  /* Change default root font size (16px), if desired */
+  --copyFontFamily: "Inter", sans-serif;
+  --headingFontFamily: "Space Grotesk", sans-serif;
+  font-size: 16px;
+ /* Change default root font size (16px), if desired */
   font-size: 18px;
 
-  /* You can also use it for generally applied sizing and spacing. */
-  --borderRadius: 6px;
-  --boxShadow: 0 2px 5px rgba(#333, 0.2);
+  /* You can also use it for generally applied sizing and spacing. */ Sizing and Spacing */
+  --borderRadius: 4px;
+  --boxShadow: 0 1px 3px rgba(20, 20, 20, 0.08);
+
 }
 
 
@@ -109,48 +119,48 @@ body { font-family: var(--copyFontFamily); }
 h1,h2,h3 { font-family: var(--headingFontFamily); }
 
 /* Emphasis and Bolding */
-strong { font-weight: 500; }
+strong { font-weight: 600; }
 em { font-style: italic; }
 
 /* Font Weight, Sizing & Spacing */
 body {
-  font-weight: 300;
-  line-height: 1.5;
-  transition: all 0.3s ease;
+  font-weight: 400;
+  line-height: 1.6;
+  transition: all 0.25s ease;
 }
 h1 {
   font-weight: 700;
   /* Check out the clamp() method! */
-  font-size: clamp(2.5rem,3rem,3.5rem);
-  line-height: 1.2;
-  text-transform: uppercase;
+  font-size: clamp(2.5rem, 3vw, 3rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
 }
 h2 {
-  font-weight: 500;
-  font-size: clamp(1.75rem,2rem,2.5rem);
+  font-weight: 600;
+  font-size: clamp(1.5rem, 2.2vw, 2rem);
   line-height: 1.2;
-  text-transform: uppercase;
+  letter-spacing: -0.01em;
 }
 h3 {
   font-weight: 500;
-  font-size: clamp(1.25rem,1.5rem,1.75rem);
-  line-height: 1.2;
+  font-size: clamp(1.25rem, 1.5vw, 1.5rem);
+  line-height: 1.3;
 }
 h4 {
-  font-weight: 300;
-  font-size: clamp(1.25rem,1.5rem,1.75rem);
-  line-height: 1.2;
-  font-style: italic;
+  font-weight: 500;
+  font-size: clamp(1.1rem, 1.3vw, 1.25rem);
+  line-height: 1.35;
 }
 h5 {
-  font-weight: 300;
-  font-size: 1.05rem;
-  line-height: 1.2;
+  font-weight: 500;
+  font-size: 1rem;
+  line-height: 1.4;
 }
 h6 {
-  font-weight: 200;
-  font-size: 1.05rem;
-  line-height: 1.2;
+  font-weight: 400;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  color: var(--neutralShade6)
 }
 
 a { font-weight: 500; }
@@ -160,40 +170,38 @@ a { font-weight: 500; }
 /* default links */
 a {
   color: var(--foregroundColor);
-  border-bottom: 2px dashed;
+  text-decoration: none;
+  border-bottom: 1px solid var(--neutralShade6);
   cursor: pointer;
-  transition: 0.4s;
+  transition: 0.25s ease;
 }
 a:hover {
-  background-color: var(--accentColor);
-  border-bottom: 3px solid var(--secondaryShade5);
-  transition: 0.4s;
+  background-color: var(--neutralShade3);
+  border-bottom: 1px solid var(--foregroundColor);
 }
 
 /* primary color links */
 a.primary {
   color: var(--primaryColor);
-  border-bottom: 2px dashed;
+  border-bottom: 1px solid var(--primaryColor);
   cursor: pointer;
-  transition: 0.4s;
+  transition: 0.25s ease;
 }
 a.primary:hover {
   color: var(--primaryShade1);
-  background-color: var(--primaryShade4);
-  border-bottom: 3px solid var(--secondaryColor);
-  transition: 0.4s;
+  background-color: var(--primaryColor);
+  border-bottom: 1px solid var(--primaryColor);
 }
 
 /* secondary color links */
 a.secondary {
-  color: var(--secondaryShade5);
-  border-bottom: 2px dashed;
+  color: var(--secondaryColor);
+  border-bottom: 1px solid var(--secondaryColor);
   cursor: pointer;
-  transition: 0.4s;
+  transition: 0.25s ease;
 }
 a.secondary:hover {
   color: var(--secondaryShade1);
-  background-color: var(--secondaryShade5);
-  border-bottom: 3px solid var(--primaryColor);
-  transition: 0.4s;
+  background-color: var(--secondaryColor);
+  border-bottom: 1px solid var(--secondaryColor);
 }
