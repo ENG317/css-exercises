@@ -1,6 +1,6 @@
 .container {
   display: grid;
-  grid-template-columns: repeat(6, 1fr);
+  grid-template-columns: repeat(6, 1fr) ;
   grid-template-rows: repeat(4, 1fr);
 }
 
@@ -31,10 +31,6 @@
   grid-column-end: 4;
   grid-row-start: 2;
   grid-row-end: 4;
-}
-
-.tile4 img {
-
 }
 
 .tile5{
