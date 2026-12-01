@@ -524,6 +524,7 @@ I found that the banner became more centered  */
 
         h3.card__main_name {
           font-size: 1.5rem;
+          /* LINDGREN: note how there's a missing semi-colon after `margin: auto` That's why there's an error in red squiggles thereafter on the next line. Be sure to mind those details. I would start a new line for each property to make it more readable. */
           margin-bottom: 0.25rem; max-width: 810px; margin: auto
 
           & > span {
