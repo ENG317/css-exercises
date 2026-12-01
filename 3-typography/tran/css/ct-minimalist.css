@@ -1,0 +1,207 @@
+/*======================================
+  MINIMALIST VIBE — CUSTOM STYLES
+=======================================*/
+.font__first-level {
+  font-family: var(--headingFontFamily);
+}
+
+.font__second-level {
+  font-family: var(--copyFontFamily);
+}
+
+/* I'm Keep the existing "STYLES BELOW ARE SPECIFIC TO THE STYLE GUIDE" section untouched below this point */
+/*
+  When you complete this style guide, you will copy the following scope of the code below starting at the font import until the comment that states "STYLES BELOW ARE SPECIFIC TO THE STYLE GUIDE"
+
+  */  /* this is my import: 
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+AU+SA+Guides&display=swap');
+</style>
+
+/*============
+  IMPORT FONTS
+  1. Import your own fonts via https://fonts.google.com. Be sure to revise the family names in the CSS and in the HTML
+==============*/
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap');
+
+
+/*============
+  COLOR SCHEME
+
+  2. Define the color scheme within the root element by using CSS variables:
+
+    - '--variableName: color_value;'
+    - Use in code later as "color: var(--variableName)"
+
+  The power of CSS variables includes interchangability. For example, when you want to change your color pallette, you only need to change the value defined at the variable.
+
+  For example, if you want to change your background and foreground colors, your primary and secondary colors, etc., locate the variable in the :root, change it, and then that value will be applied anywhere that variable is used in your CSS.
+
+  Define it once, use across your code.
+  Change it in one spot, it changes everywhere it's used in your code!
+
+  - See https://randoma11y.com to establish the initial basic 2-color scheme: primary and secondary colors.
+
+  - Make sure the colors are AAA rated, as this meets A11Y standards for color contrasts
+
+  - You can also use Adobe's Color Picker: https://color.adobe.com/create/color-wheel. Just make sure the colors are AAA rated by testing the darkest vs. lightest colors here: https://webaim.org/resources/contrastchecker/
+
+  - Note how the colors shades move from 1-5, i.e., lighter shades to darker shades. To produce shades, use VS Code's color picker tool to produce gradiations of the initial color.
+
+  - If you want //accent// shade(s), feel free to consider additional complimentary colors.
+=============*/
+
+:root {
+  --backgroundColor: #fafafa;
+  --foregroundColor: #141414;
+
+  /* Primary: Deep Slate */
+  --primaryColor: #1e293b;
+  --primaryShade1: #f8fafc;
+  --primaryShade2: #e2e8f0;
+  --primaryShade3: #94a3b8;
+  --primaryShade4: #475569;
+  --primaryShade5: #0f172a;
+
+  /* Secondary: Muted Warm Rust */
+  --secondaryColor: #7c2d12;
+  --secondaryShade1: #fff7ed;
+  --secondaryShade2: #ffedd5;
+  --secondaryShade3: #fdba74;
+  --secondaryShade4: #9a3412;
+  --secondaryShade5: #431407;
+
+  /* Accents: I Kept it subtle/neutral for minimalist */
+
+  /* Neutrals */
+  --neutralShade1: #ffffff;
+  --neutralShade2: #f5f5f5;
+  --neutralShade3: #e5e5e5;
+  --neutralShade4: #d4d4d4;
+  --neutralShade5: #737373;
+  --neutralShade6: #525252;
+  --neutralShade7: #262626;
+  --neutralShade8: #141414;
+
+  --grayColor: #737373;
+  --lightGrayColor: #e5e5e5;
+
+  /* Fonts */
+  --copyFontFamily: "Inter", sans-serif;
+  --headingFontFamily: "Space Grotesk", sans-serif;
+  font-size: 16px;
+ /* Change default root font size (16px), if desired */
+  font-size: 18px;
+
+  /* You can also use it for generally applied sizing and spacing. */ Sizing and Spacing */
+  --borderRadius: 4px;
+  --boxShadow: 0 1px 3px rgba(20, 20, 20, 0.08);
+
+}
+
+
+/*
+  After you define your color schemes above, revise the color and typography rulesets below in accordance with your desired new font families, weights, line-heights, etc. You can even modify which variables are being used.
+*/
+
+/* GENERAL COLOR SCHEME */
+body {
+  background: var(--backgroundColor);
+  color: var(--foregroundColor);
+}
+
+/*==========
+  TYPOGRAPHY
+===========*/
+
+/* Font Families */
+body { font-family: var(--copyFontFamily); }
+h1,h2,h3 { font-family: var(--headingFontFamily); }
+
+/* Emphasis and Bolding */
+strong { font-weight: 600; }
+em { font-style: italic; }
+
+/* Font Weight, Sizing & Spacing */
+body {
+  font-weight: 400;
+  line-height: 1.6;
+  transition: all 0.25s ease;
+}
+h1 {
+  font-weight: 700;
+  /* Check out the clamp() method! */
+  font-size: clamp(2.5rem, 3vw, 3rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+h2 {
+  font-weight: 600;
+  font-size: clamp(1.5rem, 2.2vw, 2rem);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+h3 {
+  font-weight: 500;
+  font-size: clamp(1.25rem, 1.5vw, 1.5rem);
+  line-height: 1.3;
+}
+h4 {
+  font-weight: 500;
+  font-size: clamp(1.1rem, 1.3vw, 1.25rem);
+  line-height: 1.35;
+}
+h5 {
+  font-weight: 500;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+h6 {
+  font-weight: 400;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  color: var(--neutralShade6)
+}
+
+a { font-weight: 500; }
+
+/* Default Font Colors & Styling */
+
+/* default links */
+a {
+  color: var(--foregroundColor);
+  text-decoration: none;
+  border-bottom: 1px solid var(--neutralShade6);
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+a:hover {
+  background-color: var(--neutralShade3);
+  border-bottom: 1px solid var(--foregroundColor);
+}
+
+/* primary color links */
+a.primary {
+  color: var(--primaryColor);
+  border-bottom: 1px solid var(--primaryColor);
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+a.primary:hover {
+  color: var(--primaryShade1);
+  background-color: var(--primaryColor);
+  border-bottom: 1px solid var(--primaryColor);
+}
+
+/* secondary color links */
+a.secondary {
+  color: var(--secondaryColor);
+  border-bottom: 1px solid var(--secondaryColor);
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+a.secondary:hover {
+  color: var(--secondaryShade1);
+  background-color: var(--secondaryColor);
+  border-bottom: 1px solid var(--secondaryColor);
+}

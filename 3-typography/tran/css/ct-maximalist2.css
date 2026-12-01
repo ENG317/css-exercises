@@ -6,7 +6,9 @@
   IMPORT FONTS
   1. Import your own fonts via https://fonts.google.com. Be sure to revise the family names in the CSS and in the HTML
 ==============*/
-@import url('https://fonts.googleapis.com/css2?family=Patua+One&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@300;400;700&family=Lobster&display=swap');
+
 
 /*============
   COLOR SCHEME
@@ -35,52 +37,51 @@
 =============*/
 
 :root {
-  --backgroundColor: #f3faff;
-  --foregroundColor: #0d242f;
+  /* Font families */
+  --font-heading: 'Bebas Neue', cursive, sans-serif;
+  --font-body: 'Roboto', sans-serif;
+  --font-display: 'Lobster', cursive;
 
-  --primaryColor: #005687;
-  --primaryShade1: #e1f5fe;
-  --primaryShade2: #b3e5fc;
-  --primaryShade3: #4fc3f7;
-  --primaryShade4: #0288d1;
-  --primaryShade5: #186cb8;
+  /* Font sizes — Maximalist uses BIG headlines */
+  --font-size-h1: 5rem;
+  --font-size-h2: 3.5rem;
+  --font-size-h3: 2.5rem;
+  --font-size-body: 1.125rem;
+  --font-size-small: 0.875rem;
 
-  --secondaryColor: #f44336;
-  --secondaryShade1: #ffdde0;
-  --secondaryShade2: #ffcdd2;
-  --secondaryShade3: #ef9a9a;
-  --secondaryShade4: #d32f2f;
-  --secondaryShade5: #b71c1c;
+  /* Font weights */
+  --font-weight-bold: 700;
+  --font-weight-medium: 400;
+  --font-weight-light: 300;
 
-  --accentColor: #f1b211;
-  --accentShade1: #f9f1dc;
-  --accentShade2: #f4dea7;
-  --accentShade3: #f2cb69;
-  --accentShade4: #f0bb34;
-  --accentShade5: #b68300;
+  /* Line heights — tight for headings, energetic */
+  --line-height-heading: 1.0;
+  --line-height-body: 1.5;
 
-  --accent2Color: #009688;
-  --accent2Shade1: #e0f2f1;
-  --accent2Shade2: #b2dfdb;
-  --accent2Shade3: #64babe;
-  --accent2Shade4: #429499;
-  --accent2Shade5: #1d7b80;
+  /* Colors — bold, saturated, high contrast */
+  --color-primary: #ff2d55;       /* Hot pink */
+  --color-secondary: #5856d6;     /* Deep purple */
+  --color-accent1: #ffcc00;       /* Bright yellow */
+  --color-accent2: #32cd32;       /* Lime green */
+  --color-bg: #1a0a2e;            /* Deep dark purple-black */
+  --color-text: #f5f5f5;          /* Off-white */
+  --color-link: #ffcc00;
+  --color-link-hover: #ff2d55;
 
-  --neutralShade1: #f2f2f2;
-  --neutralShade2: #e8e9e9;
-  --neutralShade3: #d1d3d4;
-  --neutralShade4: #babdbf;
-  --neutralShade5: #808488;
-  --neutralShade6: #666a6d;
-  --neutralShade7: #4d5052;
-  --neutralShade8: #212122;
-
-  --grayColor: #999;
-  --lightGrayColor: #ddd;
+  /* Neutral shades — dark to light */
+  --neutral-1: #ffffff;
+  --neutral-2: #e0e0e0;
+  --neutral-3: #b0b0b0;
+  --neutral-4: #808080;
+  --neutral-5: #505050;
+  --neutral-6: #303030;
+  --neutral-7: #1a1a2e;
+  --neutral-8: #0d0a1a;
+}
 
   /* Fonts */
-  --copyFontFamily: "Raleway", sans-serif;
-  --headingFontFamily: "Patua One", serif;
+  --copyFontFamily: "Poppins", sans-serif;
+  --headingFontFamily: "Exo 2", serif;
   /* Change default root font size (16px), if desired */
   font-size: 18px;
 
@@ -89,7 +90,6 @@
   --boxShadow: 0 2px 5px rgba(#333, 0.2);
 }
 
-
 /*
   After you define your color schemes above, revise the color and typography rulesets below in accordance with your desired new font families, weights, line-heights, etc. You can even modify which variables are being used.
 */
@@ -97,7 +97,7 @@
 /* GENERAL COLOR SCHEME */
 body {
   background: var(--backgroundColor);
-  color: var(--foregroundColor);
+  color: var(--neutralShade8);
 }
 
 /*==========
@@ -106,69 +106,48 @@ body {
 
 /* Font Families */
 body { font-family: var(--copyFontFamily); }
-h1,h2,h3 { font-family: var(--headingFontFamily); }
-
-/* Emphasis and Bolding */
-strong { font-weight: 500; }
-em { font-style: italic; }
-
-/* Font Weight, Sizing & Spacing */
-body {
-  font-weight: 300;
-  line-height: 1.5;
-  transition: all 0.3s ease;
-}
-h1 {
-  font-weight: 700;
-  /* Check out the clamp() method! */
-  font-size: clamp(2.5rem,3rem,3.5rem);
-  line-height: 1.2;
+h1, h2, h3 {
+  font-family: var(--font-heading);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-heading);
+  color: var(--color-primary);
   text-transform: uppercase;
-}
-h2 {
-  font-weight: 500;
-  font-size: clamp(1.75rem,2rem,2.5rem);
-  line-height: 1.2;
-  text-transform: uppercase;
-}
-h3 {
-  font-weight: 500;
-  font-size: clamp(1.25rem,1.5rem,1.75rem);
-  line-height: 1.2;
-}
-h4 {
-  font-weight: 300;
-  font-size: clamp(1.25rem,1.5rem,1.75rem);
-  line-height: 1.2;
-  font-style: italic;
-}
-h5 {
-  font-weight: 300;
-  font-size: 1.05rem;
-  line-height: 1.2;
-}
-h6 {
-  font-weight: 200;
-  font-size: 1.05rem;
-  line-height: 1.2;
+  letter-spacing: 0.05em;
 }
 
-a { font-weight: 500; }
+h1 { font-size: var(--font-size-h1); }
+h2 { font-size: var(--font-size-h2); }
+h3 { font-size: var(--font-size-h3); }
 
-/* Default Font Colors & Styling */
+p, li, a, span {
+  font-family: var(--font-body);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-body);
+  color: var(--color-text);
+}
 
-/* default links */
+p { font-size: var(--font-size-body); }
+small { font-size: var(--font-size-small); }
+
+/* Display font for special elements */
+.font__display-level {
+  font-family: var(--font-display);
+  font-size: var(--font-size-h2);
+  color: var(--color-accent1);
+}
+
+/* Links — bold and noticeable */
 a {
-  color: var(--foregroundColor);
-  border-bottom: 2px dashed;
-  cursor: pointer;
-  transition: 0.4s;
+  color: var(--color-link);
+  text-decoration: underline;
+  font-weight: var(--font-weight-bold);
 }
+
 a:hover {
-  background-color: var(--accentColor);
-  border-bottom: 3px solid var(--secondaryShade5);
-  transition: 0.4s;
+  color: var(--color-link-hover);
+  text-decoration: none;
 }
+
 
 /* primary color links */
 a.primary {
@@ -197,3 +176,4 @@ a.secondary:hover {
   border-bottom: 3px solid var(--primaryColor);
   transition: 0.4s;
 }
+
