@@ -35,11 +35,11 @@
 /* Wireframe Two */
 
 .wireframe-two {
-  display: flex;
-  flex-direction: column;
+  /* display: flex; */
+  /* flex-direction: column; */
 
-  width: 90%;
-  margin: 0 auto;
+  /* width: 90%;
+  margin: 0 auto; */
 }
 
 /* Row One & Three */
@@ -48,6 +48,8 @@
   display: flex;
   border-top: 2px solid lightblue;
   border-bottom: 2px solid lightblue;
+  /* Added a flex-wrap */
+  flex-wrap: wrap;
 }
 
 /* Row Two */
@@ -60,17 +62,20 @@
 /* Text Boxes */
 
 .text-card {
-  width: 50%;
-  box-sizing: border-box;
-  padding: 2rem;
+  /* width: 50%; */
+  /* LINDGREN: Use the flex rule that we learned instead */
+  flex: 1 1 50%;
+  /* box-sizing: border-box;
+  padding: 2rem; */
 }
 
 /* Image Content */
 
 .image-block {
-  width: 50%;
-  box-sizing: border-box;
-  padding: 2rem;
+  /* width: 50%; */
+  flex: 1 1 50%;
+  /* box-sizing: border-box;
+  padding: 2rem; */
 }
 
 .image-block img {
