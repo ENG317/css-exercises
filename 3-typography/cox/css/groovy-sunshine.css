@@ -199,3 +199,26 @@ a.secondary:hover {
   border-bottom: 3px solid var(--primaryColor);
   transition: 0.4s;
 }
+
+/*==========================
+  CUSTOM LINK STYLES (GROOVY)
+===========================*/
+
+/* Make every link a little bolder and more spaced out */
+a {
+  padding: 2px 6px;
+  border-radius: var(--borderRadius);
+  text-decoration: none;
+}
+
+/* Default link hover: turquoise glow with plum text */
+a:hover {
+  color: var(--foregroundColor);
+  background-color: var(--accentColor);
+  border-bottom: 3px solid var(--secondaryColor);
+}
+
+/* Italic headlines get a pop of color */
+h4 {
+  color: var(--secondaryShade5);
+}
