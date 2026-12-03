@@ -34,6 +34,8 @@
   - If you want //accent// shade(s), feel free to consider additional complimentary colors.
 =============*/
 
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
 :root {
   --backgroundColor: #fff4d6;
   --foregroundColor: #3a1a3f;
@@ -79,8 +81,8 @@
   --lightGrayColor: #ddd;
 
   /* Fonts */
-  --copyFontFamily: "Raleway", sans-serif;
-  --headingFontFamily: "Patua One", serif;
+  --copyFontFamily: "Nunito", sans-serif;
+  --headingFontFamily: "Fredoka", sans-serif;
   /* Change default root font size (16px), if desired */
   font-size: 18px;
 
