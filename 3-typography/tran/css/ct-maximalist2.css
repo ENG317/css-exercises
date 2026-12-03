@@ -77,7 +77,8 @@
   --neutral-6: #303030;
   --neutral-7: #1a1a2e;
   --neutral-8: #0d0a1a;
-}
+/* LINDGREN: This curly brace below was causing an error. Also , Not  */
+/* } */
 
   /* Fonts */
   --copyFontFamily: "Poppins", sans-serif;

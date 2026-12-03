@@ -22,45 +22,17 @@
 }
 
 .flex-row {
-  display: flex;
-  flex-wrap: wrap;
-  flex-direction: column;
 
-  .row-1 {
+  & > div {
     display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
     flex-wrap: wrap;
 
-    .row-text {
-      align-self: flex-start;
-      flex: 1 1 50%;
-    }
-
-    .row-image {
-      align-self: flex-end;
-      flex: 1 1 50%;
-    }
+    & .text   { flex: 1 1 50%; }
+    & .image  { flex: 1 1 50%; }
   }
 
-  .row-2 {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    background-color: lightsalmon;
-
-    .row-text {
-      align-self: flex-end;
-      flex: 1 1 50%;
-    }
-
-    .row-image {
-      align-self: flex-start;
-      flex: 1 1 50%;
-    }
+  & > div:nth-child(even) {
+    background-color: salmon;
   }
 }
 
