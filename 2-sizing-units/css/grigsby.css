@@ -102,20 +102,23 @@
     line-height: 2;
   }
   & .wf_image_left {
-  float: left;
-  width: 300px;
-  margin: 0 20px 20px 0;
-}
+    /* LINDGREN: Resolved indenation issues; Added suggested responsive image sizing */
+    float: left;
+    /* Clamp: 3 parameters: a minimum value, a preferred value, and a maximum allowed value */
+    width: clamp(100px, 200px, 300px);
+    /* width: 300px; */
+    margin: 0 20px 20px 0;
+  }
 
-& .wf_image_right {
-  float: right;
-  width: 200px;
-  margin: 0 0 20px 20px;
-}
+  & .wf_image_right {
+    float: right;
+    width: 200px;
+    margin: 0 0 20px 20px;
+  }
 
-&::after {
-  content: "";
-  display: block;
-  clear: both;
-}
+  &::after {
+    content: "";
+    display: block;
+    clear: both;
+  }
 }

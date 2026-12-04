@@ -6,7 +6,7 @@
   IMPORT FONTS
   1. Import your own fonts via https://fonts.google.com. Be sure to revise the family names in the CSS and in the HTML
 ==============*/
-@import url('https://fonts.googleapis.com/css2?family=Patua+One&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
 
 /*============
   COLOR SCHEME
@@ -34,30 +34,32 @@
   - If you want //accent// shade(s), feel free to consider additional complimentary colors.
 =============*/
 
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
 :root {
-  --backgroundColor: #f3faff;
-  --foregroundColor: #0d242f;
+  --backgroundColor: #fff4d6;
+  --foregroundColor: #3a1a3f;
 
-  --primaryColor: #005687;
-  --primaryShade1: #e1f5fe;
-  --primaryShade2: #b3e5fc;
-  --primaryShade3: #4fc3f7;
-  --primaryShade4: #0288d1;
-  --primaryShade5: #186cb8;
+  --primaryColor: #7a1f6b;
+  --primaryShade1: #f6e4f2;
+  --primaryShade2: #e6bddd;
+  --primaryShade3: #c46bb3;
+  --primaryShade4: #8a2679;
+  --primaryShade5: #8a2679;
 
-  --secondaryColor: #f44336;
-  --secondaryShade1: #ffdde0;
-  --secondaryShade2: #ffcdd2;
-  --secondaryShade3: #ef9a9a;
-  --secondaryShade4: #d32f2f;
-  --secondaryShade5: #b71c1c;
+  --secondaryColor: #f26b1d;
+  --secondaryShade1: #fde9dc;
+  --secondaryShade2: #fbcaa8;
+  --secondaryShade3: #f79a63;
+  --secondaryShade4: #d4520f;
+  --secondaryShade5: #8a3000;
 
-  --accentColor: #f1b211;
-  --accentShade1: #f9f1dc;
-  --accentShade2: #f4dea7;
-  --accentShade3: #f2cb69;
-  --accentShade4: #f0bb34;
-  --accentShade5: #b68300;
+  --accentColor: #4fe0cf;
+  --accentShade1: #e6fbf8;
+  --accentShade2: #bff5ee;
+  --accentShade3: #7eeadd;
+  --accentShade4: #1fa89a;
+  --accentShade5: #0d6b62;
 
   --accent2Color: #009688;
   --accent2Shade1: #e0f2f1;
@@ -79,8 +81,8 @@
   --lightGrayColor: #ddd;
 
   /* Fonts */
-  --copyFontFamily: "Raleway", sans-serif;
-  --headingFontFamily: "Patua One", serif;
+  --copyFontFamily: "Nunito", sans-serif;
+  --headingFontFamily: "Fredoka", sans-serif;
   /* Change default root font size (16px), if desired */
   font-size: 18px;
 
@@ -196,4 +198,27 @@ a.secondary:hover {
   background-color: var(--secondaryShade5);
   border-bottom: 3px solid var(--primaryColor);
   transition: 0.4s;
+}
+
+/*==========================
+  CUSTOM LINK STYLES (GROOVY)
+===========================*/
+
+/* Make every link a little bolder and more spaced out */
+a {
+  padding: 2px 6px;
+  border-radius: var(--borderRadius);
+  text-decoration: none;
+}
+
+/* Default link hover: turquoise glow with plum text */
+a:hover {
+  color: var(--foregroundColor);
+  background-color: var(--accentColor);
+  border-bottom: 3px solid var(--secondaryColor);
+}
+
+/* Italic headlines get a pop of color */
+h4 {
+  color: var(--secondaryShade5);
 }

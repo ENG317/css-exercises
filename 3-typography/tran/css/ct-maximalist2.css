@@ -1,0 +1,180 @@
+/*
+  When you complete this style guide, you will copy the following scope of the code below starting at the font import until the comment that states "STYLES BELOW ARE SPECIFIC TO THE STYLE GUIDE"
+*/
+
+/*============
+  IMPORT FONTS
+  1. Import your own fonts via https://fonts.google.com. Be sure to revise the family names in the CSS and in the HTML
+==============*/
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@300;400;700&family=Lobster&display=swap');
+
+
+/*============
+  COLOR SCHEME
+
+  2. Define the color scheme within the root element by using CSS variables:
+
+    - '--variableName: color_value;'
+    - Use in code later as "color: var(--variableName)"
+
+  The power of CSS variables includes interchangability. For example, when you want to change your color pallette, you only need to change the value defined at the variable.
+
+  For example, if you want to change your background and foreground colors, your primary and secondary colors, etc., locate the variable in the :root, change it, and then that value will be applied anywhere that variable is used in your CSS.
+
+  Define it once, use across your code.
+  Change it in one spot, it changes everywhere it's used in your code!
+
+  - See https://randoma11y.com to establish the initial basic 2-color scheme: primary and secondary colors.
+
+  - Make sure the colors are AAA rated, as this meets A11Y standards for color contrasts
+
+  - You can also use Adobe's Color Picker: https://color.adobe.com/create/color-wheel. Just make sure the colors are AAA rated by testing the darkest vs. lightest colors here: https://webaim.org/resources/contrastchecker/
+
+  - Note how the colors shades move from 1-5, i.e., lighter shades to darker shades. To produce shades, use VS Code's color picker tool to produce gradiations of the initial color.
+
+  - If you want //accent// shade(s), feel free to consider additional complimentary colors.
+=============*/
+
+:root {
+  /* Font families */
+  --font-heading: 'Bebas Neue', cursive, sans-serif;
+  --font-body: 'Roboto', sans-serif;
+  --font-display: 'Lobster', cursive;
+
+  /* Font sizes — Maximalist uses BIG headlines */
+  --font-size-h1: 5rem;
+  --font-size-h2: 3.5rem;
+  --font-size-h3: 2.5rem;
+  --font-size-body: 1.125rem;
+  --font-size-small: 0.875rem;
+
+  /* Font weights */
+  --font-weight-bold: 700;
+  --font-weight-medium: 400;
+  --font-weight-light: 300;
+
+  /* Line heights — tight for headings, energetic */
+  --line-height-heading: 1.0;
+  --line-height-body: 1.5;
+
+  /* Colors — bold, saturated, high contrast */
+  --color-primary: #ff2d55;       /* Hot pink */
+  --color-secondary: #5856d6;     /* Deep purple */
+  --color-accent1: #ffcc00;       /* Bright yellow */
+  --color-accent2: #32cd32;       /* Lime green */
+  --color-bg: #1a0a2e;            /* Deep dark purple-black */
+  --color-text: #f5f5f5;          /* Off-white */
+  --color-link: #ffcc00;
+  --color-link-hover: #ff2d55;
+
+  /* Neutral shades — dark to light */
+  --neutral-1: #ffffff;
+  --neutral-2: #e0e0e0;
+  --neutral-3: #b0b0b0;
+  --neutral-4: #808080;
+  --neutral-5: #505050;
+  --neutral-6: #303030;
+  --neutral-7: #1a1a2e;
+  --neutral-8: #0d0a1a;
+/* LINDGREN: This curly brace below was causing an error. Also , Not  */
+/* } */
+
+  /* Fonts */
+  --copyFontFamily: "Poppins", sans-serif;
+  --headingFontFamily: "Exo 2", serif;
+  /* Change default root font size (16px), if desired */
+  font-size: 18px;
+
+  /* You can also use it for generally applied sizing and spacing. */
+  --borderRadius: 6px;
+  --boxShadow: 0 2px 5px rgba(#333, 0.2);
+}
+
+/*
+  After you define your color schemes above, revise the color and typography rulesets below in accordance with your desired new font families, weights, line-heights, etc. You can even modify which variables are being used.
+*/
+
+/* GENERAL COLOR SCHEME */
+body {
+  background: var(--backgroundColor);
+  color: var(--neutralShade8);
+}
+
+/*==========
+  TYPOGRAPHY
+===========*/
+
+/* Font Families */
+body { font-family: var(--copyFontFamily); }
+h1, h2, h3 {
+  font-family: var(--font-heading);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-heading);
+  color: var(--color-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+h1 { font-size: var(--font-size-h1); }
+h2 { font-size: var(--font-size-h2); }
+h3 { font-size: var(--font-size-h3); }
+
+p, li, a, span {
+  font-family: var(--font-body);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-body);
+  color: var(--color-text);
+}
+
+p { font-size: var(--font-size-body); }
+small { font-size: var(--font-size-small); }
+
+/* Display font for special elements */
+.font__display-level {
+  font-family: var(--font-display);
+  font-size: var(--font-size-h2);
+  color: var(--color-accent1);
+}
+
+/* Links — bold and noticeable */
+a {
+  color: var(--color-link);
+  text-decoration: underline;
+  font-weight: var(--font-weight-bold);
+}
+
+a:hover {
+  color: var(--color-link-hover);
+  text-decoration: none;
+}
+
+
+/* primary color links */
+a.primary {
+  color: var(--primaryColor);
+  border-bottom: 2px dashed;
+  cursor: pointer;
+  transition: 0.4s;
+}
+a.primary:hover {
+  color: var(--primaryShade1);
+  background-color: var(--primaryShade4);
+  border-bottom: 3px solid var(--secondaryColor);
+  transition: 0.4s;
+}
+
+/* secondary color links */
+a.secondary {
+  color: var(--secondaryShade5);
+  border-bottom: 2px dashed;
+  cursor: pointer;
+  transition: 0.4s;
+}
+a.secondary:hover {
+  color: var(--secondaryShade1);
+  background-color: var(--secondaryShade5);
+  border-bottom: 3px solid var(--primaryColor);
+  transition: 0.4s;
+}
+

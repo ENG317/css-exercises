@@ -1,0 +1,111 @@
+/* Wireframe One */
+
+.wireframe-one {
+  display: flex;
+  flex-direction: column;
+
+  width: 50%;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.image-left {
+  align-self: flex-start;
+}
+
+.text-box {
+  align-self: center;
+  
+  width: 350px;
+
+  border: 3px solid lightblue;
+
+  margin: 0 auto;
+}
+
+.image-right {
+  align-self: flex-end;
+}
+
+
+
+
+
+
+/* Wireframe Two */
+
+.wireframe-two {
+  /* display: flex; */
+  /* flex-direction: column; */
+
+  /* width: 90%;
+  margin: 0 auto; */
+}
+
+/* Row One & Three */
+
+.row {
+  display: flex;
+  border-top: 2px solid lightblue;
+  border-bottom: 2px solid lightblue;
+  /* Added a flex-wrap */
+  flex-wrap: wrap;
+}
+
+/* Row Two */
+
+.reverse-row {
+  display: flex;
+  background-color: lightblue;
+}
+
+/* Text Boxes */
+
+.text-card {
+  /* width: 50%; */
+  /* LINDGREN: Use the flex rule that we learned instead */
+  flex: 1 1 50%;
+  /* box-sizing: border-box;
+  padding: 2rem; */
+}
+
+/* Image Content */
+
+.image-block {
+  /* width: 50%; */
+  flex: 1 1 50%;
+  /* box-sizing: border-box;
+  padding: 2rem; */
+}
+
+.image-block img {
+  width: 100%;
+  display: block;
+}
+
+
+
+/* Footer */
+
+.footer {
+  display: flex;
+
+  width: 100%;
+  margin: 0 auto;
+
+  background-color: lightblue;
+  border: 2px solid black;
+}
+
+.footer-box {
+  width: 50%;
+  box-sizing: border-box;
+  padding: 2rem;
+  border: 2px solid black;
+}
+
+.footer-box p {
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+}

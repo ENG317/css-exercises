@@ -342,8 +342,11 @@ Chi comments: I am unsure as to which comment I was supposed to write other than
 /* 6. MAIN
 Chi comments: unsure if I did this right. */
 
-main{
-  root; max: width 810px; margin: auto
+main {
+  /* LINDGREN: Not quite. If you uncomment your code, you'll notice the red squiggles. That means there's an error. */
+  /* root; max: width 810px; margin: auto */
+  max-width: 810px;
+  margin: auto;
 }
 
 
@@ -433,6 +436,7 @@ I found that the banner became more centered  */
 
     /* QUESTION
       How would you explain this selection condition in plain language?
+      LINDGREN: I'm looking more for language like, "Select any descendant `a` element of the class `row` is in a hover state." I want you to demonstrate that you can read CSS selectors.
       A:  I would explain that these are to select the color and set in the structure for the rest of the code. 
     ================== */
     &:hover {
@@ -468,6 +472,7 @@ I found that the banner became more centered  */
       A: this is referencing to a line of code and seting the margins to 20px 
 
       How would you explain the selection condition in plain language?
+      LINDGREN: Again, I'm looking more for language like, "Select any hr element with the class of `small`."
       A: the & function works similar to a page citation except that the selection would be greater than. 
     ================== */
     &.small {
@@ -519,6 +524,7 @@ I found that the banner became more centered  */
 
         h3.card__main_name {
           font-size: 1.5rem;
+          /* LINDGREN: note how there's a missing semi-colon after `margin: auto` That's why there's an error in red squiggles thereafter on the next line. Be sure to mind those details. I would start a new line for each property to make it more readable. */
           margin-bottom: 0.25rem; max-width: 810px; margin: auto
 
           & > span {
@@ -588,6 +594,8 @@ I found that the banner became more centered  */
 }
 
 /* VIII. COMPONENTS OBSERVATIONS
+  LINDGREN: Make sure that you are responding to the prompts more directly.
+
   VIII.i. Write your observations in this commment. 
    CHi: I found that the card selectors aid in the viewing of the page from setting the card names to the margin size along with the set color. 
 
