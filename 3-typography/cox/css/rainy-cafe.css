@@ -34,30 +34,32 @@
   - If you want //accent// shade(s), feel free to consider additional complimentary colors.
 =============*/
 
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Karla:ital,wght@0,200..800;1,200..800&display=swap');
+
 :root {
-  --backgroundColor: #fff;
-  --foregroundColor: #111;
+  --backgroundColor: #141c2b;
+  --foregroundColor: #f3e9d2;
 
-  --primaryColor: #03a9f4;
-  --primaryShade1: #e1f5fe;
-  --primaryShade2: #b3e5fc;
+  --primaryColor: #7fb3d5;
+  --primaryShade1: #e3f0f8;
+  --primaryShade2: #bcd9ec;
   --primaryShade3: #4fc3f7;
-  --primaryShade4: #0288d1;
-  --primaryShade5: #0277bd;
+  --primaryShade4: #4f84a8;
+  --primaryShade5: #2f5a78;
 
-  --secondaryColor: #673ab7;
-  --secondaryShade1: #ede7f6;
-  --secondaryShade2: #d1c4e9;
-  --secondaryShade3: #9575cd;
-  --secondaryShade4: #512da8;
-  --secondaryShade5: #311b92;
+  --secondaryColor: #3a4a6b;
+  --secondaryShade1: #1e2840;
+  --secondaryShade2: #2a3652;
+  --secondaryShade3: #3a4a6b;
+  --secondaryShade4: #55688f;
+  --secondaryShade5: #a9b8d8;
 
-  --accentColor: #009688;
-  --accentShade1: #e0f2f1;
-  --accentShade2: #b2dfdb;
-  --accentShade3: #4db6ac;
-  --accentShade4: #00796b;
-  --accentShade5: #004d40;
+  --accentColor: #f2b84b;
+  --accentShade1: #fcf1d9;
+  --accentShade2: #f7dca0;
+  --accentShade3: #f5c971;
+  --accentShade4: #c48a1c;
+  --accentShade5: #8a5f0d;
 
   --accent2Color: #8bc34a;
   --accent2Shade1: #e7f6d5;
@@ -86,8 +88,8 @@
   --lightGrayColor: #ddd;
 
   /* Fonts */
-  --copyFontFamily: "Poppins", sans-serif;
-  --headingFontFamily: "Exo 2", serif;
+  --copyFontFamily: "Karla", sans-serif;
+  --headingFontFamily: "Cormorant Garamond", serif;
   /* Change default root font size (16px), if desired */
   font-size: 18px;
 
@@ -205,3 +207,43 @@ a.secondary:hover {
   transition: 0.4s;
 }
 
+/*===================================
+  DARK BACKGROUND + LINK STYLES (RAINY WINDOW)
+====================================*/
+
+/* Body text is cream instead of the template's dark gray */
+body {
+  color: var(--foregroundColor);
+}
+
+/* Default links: cream, with a rain-blue glow on hover */
+a {
+  color: var(--foregroundColor);
+  padding: 2px 6px;
+  border-radius: var(--borderRadius);
+  text-decoration: none;
+}
+a:hover {
+  color: var(--backgroundColor);
+  background-color: var(--primaryColor);
+  border-bottom: 3px solid var(--accentColor);
+}
+
+/* Primary links: rain blue, amber glow on hover */
+a.primary:hover {
+  color: var(--backgroundColor);
+  background-color: var(--accentColor);
+  border-bottom: 3px solid var(--primaryColor);
+}
+
+/* Secondary links: soft slate-blue, rain-blue glow on hover */
+a.secondary:hover {
+  color: var(--backgroundColor);
+  background-color: var(--secondaryShade5);
+  border-bottom: 3px solid var(--accentColor);
+}
+
+/* Italic h4 headlines get a lamp-glow color */
+h4 {
+  color: var(--accentColor);
+}
