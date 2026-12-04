@@ -3,3 +3,13 @@
   flex-direction: column;
   gap: 20px;
 }
+
+.step--left   { align-self: flex-start; }
+.step--center { align-self: center; }
+.step--right  { align-self: flex-end; }
+
+.step--center {
+  width: 300px;
+  border: 2px solid #555;
+  padding: 16px;
+}
