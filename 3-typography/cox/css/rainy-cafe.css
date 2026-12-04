@@ -36,6 +36,8 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Karla:ital,wght@0,200..800;1,200..800&display=swap');
 
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Karla:ital,wght@0,200..800;1,200..800&display=swap');
+
 :root {
   --backgroundColor: #141c2b;
   --foregroundColor: #f3e9d2;
@@ -205,6 +207,47 @@ a.secondary:hover {
   background-color: var(--secondaryShade5);
   border-bottom: 3px solid var(--primaryColor);
   transition: 0.4s;
+}
+
+/*===================================
+  DARK BACKGROUND + LINK STYLES (RAINY WINDOW)
+====================================*/
+
+/* Body text is cream instead of the template's dark gray */
+body {
+  color: var(--foregroundColor);
+}
+
+/* Default links: cream, with a rain-blue glow on hover */
+a {
+  color: var(--foregroundColor);
+  padding: 2px 6px;
+  border-radius: var(--borderRadius);
+  text-decoration: none;
+}
+a:hover {
+  color: var(--backgroundColor);
+  background-color: var(--primaryColor);
+  border-bottom: 3px solid var(--accentColor);
+}
+
+/* Primary links: rain blue, amber glow on hover */
+a.primary:hover {
+  color: var(--backgroundColor);
+  background-color: var(--accentColor);
+  border-bottom: 3px solid var(--primaryColor);
+}
+
+/* Secondary links: soft slate-blue, rain-blue glow on hover */
+a.secondary:hover {
+  color: var(--backgroundColor);
+  background-color: var(--secondaryShade5);
+  border-bottom: 3px solid var(--accentColor);
+}
+
+/* Italic h4 headlines get a lamp-glow color */
+h4 {
+  color: var(--accentColor);
 }
 
 /*===================================
