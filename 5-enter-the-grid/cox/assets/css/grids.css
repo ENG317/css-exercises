@@ -14,3 +14,20 @@
   grid-column: 1 / -1;
 }
 
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.item--finger img {
+  width: 80px;
+}
+
+.item--basket {
+  align-self: end;
+}
+
+.item--tv img {
+  margin: 0 auto;
+}
