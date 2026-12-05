@@ -1,0 +1,292 @@
+/*
+  When you complete this style guide, you will copy the following scope of the code below starting at the font import until the comment that states "STYLES BELOW ARE SPECIFIC TO THE STYLE GUIDE"
+*/
+
+/*============
+  IMPORT FONTS
+  1. Import your own fonts via https://fonts.google.com. Be sure to revise the family names in the CSS and in the HTML
+==============*/
+@import url("https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+/*============
+  COLOR SCHEME
+
+  2. Define the color scheme within the root element by using CSS variables:
+
+    - '--variableName: color_value;'
+    - Use in code later as "color: var(--variableName)"
+
+  The power of CSS variables includes interchangability. For example, when you want to change your color pallette, you only need to change the value defined at the variable.
+
+  For example, if you want to change your background and foreground colors, your primary and secondary colors, etc., locate the variable in the :root, change it, and then that value will be applied anywhere that variable is used in your CSS.
+
+  Define it once, use across your code.
+  Change it in one spot, it changes everywhere it's used in your code!
+
+  - See https://randoma11y.com to establish the initial basic 2-color scheme: primary and secondary colors.
+
+  - Make sure the colors are AAA rated, as this meets A11Y standards for color contrasts
+
+  - You can also use Adobe's Color Picker: https://color.adobe.com/create/color-wheel. Just make sure the colors are AAA rated by testing the darkest vs. lightest colors here: https://webaim.org/resources/contrastchecker/
+
+  - Note how the colors shades move from 1-5, i.e., lighter shades to darker shades. To produce shades, use VS Code's color picker tool to produce gradiations of the initial color.
+
+  - If you want //accent// shade(s), feel free to consider additional complimentary colors.
+=============*/
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Karla:ital,wght@0,200..800;1,200..800&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Karla:ital,wght@0,200..800;1,200..800&display=swap');
+
+:root {
+  --backgroundColor: #141c2b;
+  --foregroundColor: #f3e9d2;
+
+  --primaryColor: #7fb3d5;
+  --primaryShade1: #e3f0f8;
+  --primaryShade2: #bcd9ec;
+  --primaryShade3: #4fc3f7;
+  --primaryShade4: #4f84a8;
+  --primaryShade5: #2f5a78;
+
+  --secondaryColor: #3a4a6b;
+  --secondaryShade1: #1e2840;
+  --secondaryShade2: #2a3652;
+  --secondaryShade3: #3a4a6b;
+  --secondaryShade4: #55688f;
+  --secondaryShade5: #a9b8d8;
+
+  --accentColor: #f2b84b;
+  --accentShade1: #fcf1d9;
+  --accentShade2: #f7dca0;
+  --accentShade3: #f5c971;
+  --accentShade4: #c48a1c;
+  --accentShade5: #8a5f0d;
+
+  --accent2Color: #8bc34a;
+  --accent2Shade1: #e7f6d5;
+  --accent2Shade2: #c5e1a5;
+  --accent2Shade3: #aed581;
+  --accent2Shade4: #689f38;
+  --accent2Shade5: #558b2f;
+
+  --accent3Color: #f44336;
+  --accent3Shade1: #ffdde0;
+  --accent3Shade2: #ffcdd2;
+  --accent3Shade3: #ef9a9a;
+  --accent3Shade4: #d32f2f;
+  --accent3Shade5: #b71c1c;
+
+  --neutralShade1: #f2f2f2;
+  --neutralShade2: #e8e9e9;
+  --neutralShade3: #d1d3d4;
+  --neutralShade4: #babdbf;
+  --neutralShade5: #808488;
+  --neutralShade6: #666a6d;
+  --neutralShade7: #4d5052;
+  --neutralShade8: #212122;
+
+  --grayColor: #999;
+  --lightGrayColor: #ddd;
+
+  /* Fonts */
+  --copyFontFamily: "Karla", sans-serif;
+  --headingFontFamily: "Cormorant Garamond", serif;
+  /* Change default root font size (16px), if desired */
+  font-size: 18px;
+
+  /* You can also use it for generally applied sizing and spacing. */
+  --borderRadius: 6px;
+  --boxShadow: 0 2px 5px rgba(#333, 0.2);
+}
+
+/*
+  After you define your color schemes above, revise the color and typography rulesets below in accordance with your desired new font families, weights, line-heights, etc. You can even modify which variables are being used.
+*/
+
+/* GENERAL COLOR SCHEME */
+body {
+  background: var(--backgroundColor);
+  color: var(--neutralShade8);
+}
+
+/*==========
+  TYPOGRAPHY
+===========*/
+
+/* Font Families */
+body { font-family: var(--copyFontFamily); }
+h1,h2,h3 { font-family: var(--headingFontFamily); }
+
+/* Emphasis and Bolding */
+strong { font-weight: 500; }
+em { font-style: italic; }
+
+/* Font Weight, Sizing & Spacing */
+body {
+  font-weight: 300;
+  line-height: 1.5;
+  transition: all 0.3s ease;
+}
+h1 {
+  font-weight: 700;
+  /* Check out the clamp() method! */
+  font-size: clamp(2.5rem,3rem,3.5rem);
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+h2 {
+  font-weight: 500;
+  font-size: clamp(1.75rem,2rem,2.5rem);
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+h3 {
+  font-weight: 500;
+  font-size: clamp(1.25rem,1.5rem,1.75rem);
+  line-height: 1.2;
+}
+h4 {
+  font-weight: 300;
+  font-size: clamp(1.25rem,1.5rem,1.75rem);
+  line-height: 1.2;
+  font-style: italic;
+}
+h5 {
+  font-weight: 300;
+  font-size: 1.05rem;
+  line-height: 1.2;
+}
+h6 {
+  font-weight: 200;
+  font-size: 1.05rem;
+  line-height: 1.2;
+}
+
+a { font-weight: 500; }
+
+/* Default Font Colors & Styling */
+
+/* default links */
+a {
+  color: var(--neutralShade8);
+  border-bottom: 2px dashed;
+  cursor: pointer;
+  transition: 0.4s;
+}
+a:hover {
+  color: var(--neutralShade1);
+  background-color: var(--primaryColor);
+  border-bottom: 3px solid var(--primaryShade5);
+  transition: 0.4s;
+}
+
+/* primary color links */
+a.primary {
+  color: var(--primaryColor);
+  border-bottom: 2px dashed;
+  cursor: pointer;
+  transition: 0.4s;
+}
+a.primary:hover {
+  color: var(--primaryShade1);
+  background-color: var(--primaryShade4);
+  border-bottom: 3px solid var(--secondaryColor);
+  transition: 0.4s;
+}
+
+/* secondary color links */
+a.secondary {
+  color: var(--secondaryShade5);
+  border-bottom: 2px dashed;
+  cursor: pointer;
+  transition: 0.4s;
+}
+a.secondary:hover {
+  color: var(--secondaryShade1);
+  background-color: var(--secondaryShade5);
+  border-bottom: 3px solid var(--primaryColor);
+  transition: 0.4s;
+}
+
+/*===================================
+  DARK BACKGROUND + LINK STYLES (RAINY WINDOW)
+====================================*/
+
+/* Body text is cream instead of the template's dark gray */
+body {
+  color: var(--foregroundColor);
+}
+
+/* Default links: cream, with a rain-blue glow on hover */
+a {
+  color: var(--foregroundColor);
+  padding: 2px 6px;
+  border-radius: var(--borderRadius);
+  text-decoration: none;
+}
+a:hover {
+  color: var(--backgroundColor);
+  background-color: var(--primaryColor);
+  border-bottom: 3px solid var(--accentColor);
+}
+
+/* Primary links: rain blue, amber glow on hover */
+a.primary:hover {
+  color: var(--backgroundColor);
+  background-color: var(--accentColor);
+  border-bottom: 3px solid var(--primaryColor);
+}
+
+/* Secondary links: soft slate-blue, rain-blue glow on hover */
+a.secondary:hover {
+  color: var(--backgroundColor);
+  background-color: var(--secondaryShade5);
+  border-bottom: 3px solid var(--accentColor);
+}
+
+/* Italic h4 headlines get a lamp-glow color */
+h4 {
+  color: var(--accentColor);
+}
+
+/*===================================
+  DARK BACKGROUND + LINK STYLES (RAINY WINDOW)
+====================================*/
+
+/* Body text is cream instead of the template's dark gray */
+body {
+  color: var(--foregroundColor);
+}
+
+/* Default links: cream, with a rain-blue glow on hover */
+a {
+  color: var(--foregroundColor);
+  padding: 2px 6px;
+  border-radius: var(--borderRadius);
+  text-decoration: none;
+}
+a:hover {
+  color: var(--backgroundColor);
+  background-color: var(--primaryColor);
+  border-bottom: 3px solid var(--accentColor);
+}
+
+/* Primary links: rain blue, amber glow on hover */
+a.primary:hover {
+  color: var(--backgroundColor);
+  background-color: var(--accentColor);
+  border-bottom: 3px solid var(--primaryColor);
+}
+
+/* Secondary links: soft slate-blue, rain-blue glow on hover */
+a.secondary:hover {
+  color: var(--backgroundColor);
+  background-color: var(--secondaryShade5);
+  border-bottom: 3px solid var(--accentColor);
+}
+
+/* Italic h4 headlines get a lamp-glow color */
+h4 {
+  color: var(--accentColor);
+}
