@@ -7,3 +7,10 @@
 .item {
   border: 2px solid #555;
   padding: 12px;
+}
+
+.item--tv,
+.item--tabletop {
+  grid-column: 1 / -1;
+}
+
