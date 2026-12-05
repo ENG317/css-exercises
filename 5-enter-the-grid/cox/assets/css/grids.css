@@ -1,4 +1,9 @@
 .grid {
   display: grid;
   grid-template-columns: 2fr 2fr 1fr;
+  gap: 16px;
 }
+
+.item {
+  border: 2px solid #555;
+  padding: 12px;
