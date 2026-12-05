@@ -1,41 +1,57 @@
 .block-one {
   grid-area: block-one;
   background-color: crimson;
+  width: 60px;
 }
 
 .block-two {
   grid-area: block-two;
   background-color: crimson;
+  width: 60px;
 }
 
 .block-three {
   grid-area: block-three;
   background-color: yellow;
+  width: 60px;
+}
+
+.middle-colorone {
+  background-color: yellow;
+  width: 60px;
 }
 
 .block-four {
   grid-area: block-four;
   background-color: yellow;
+  width: 60px;
 }
 
 .block-five {
   grid-area: block-five;
   background-color: green;
+  width: 60px;
+}
+
+.last-colorone {
+  background-color: green;
+  width: 60px;
 }
 
 .block-six {
   grid-area: block-six;
   background-color: green;
+  width: 60px;
 }
 
 .container {
-  grid-template-columns: repeat(2, 1fr);
-  grid-template-rows: repeat(2, 5fr);
+  grid-template-rows: repeat(1, 5fr);
   display: grid;
-  gap: 40px;
   padding: 80px;
   grid-template-areas:
     "block-one block-two"
+    ". ."
     "block-three block-four"
+    ". ."
     "block-five block-six";
 }
