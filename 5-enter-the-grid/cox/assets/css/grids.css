@@ -1,33 +1,44 @@
-.grid {
-  display: grid;
-  grid-template-columns: 2fr 2fr 1fr;
-  gap: 16px;
-}
-
-.item {
-  border: 2px solid #555;
-  padding: 12px;
-}
-
-.item--tv,
-.item--tabletop {
-  grid-column: 1 / -1;
-}
-
+/*=============================
+  GENERAL
+==============================*/
 img {
   max-width: 100%;
   height: auto;
   display: block;
 }
 
+/*=============================
+  LAYOUT 1: ENTERTAINMENT CENTER
+==============================*/
+
+/* Grid container: 3 columns, the shelves wide and the basket narrow */
+.grid {
+  display: grid;
+  grid-template-columns: 2fr 2fr 1fr;
+  gap: 16px;
+}
+
+/* All grid items */
+.item {
+  border: 2px solid #555;
+  padding: 12px;
+}
+
+/* TV and tabletop span from the first line to the last */
+.item--tv,
+.item--tabletop {
+  grid-column: 1 / -1;
+}
+
+/* Alignment and image sizing */
 .item--finger img {
   width: 80px;
 }
 
-.item--basket {
-  align-self: end;
-}
-
 .item--tv img {
   margin: 0 auto;
+}
+
+.item--basket {
+  align-self: end;
 }
