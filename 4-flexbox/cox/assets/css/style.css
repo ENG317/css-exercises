@@ -42,3 +42,9 @@
 .row--footer > div:last-child {
   border-right: none;
 }
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
