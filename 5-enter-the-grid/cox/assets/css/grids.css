@@ -58,3 +58,9 @@ img {
 .item--cards     { grid-column: 2 / 4; grid-row: 2; }
 .item--coupons   { grid-column: 1 / 4; grid-row: 3; }
 .item--dispenser { grid-column: 1 / 4; grid-row: 4; }
+
+/* Right door: columns 4 to 6 */
+.item--schedule  { grid-column: 4 / 7; grid-row: 1; }
+.item--wb-right  { grid-column: 4 / 6; grid-row: 2; }
+.item--markers   { grid-column: 6 / 7; grid-row: 2; }
+.item--newspaper { grid-column: 4 / 7; grid-row: 3 / 5; }
