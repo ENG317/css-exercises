@@ -42,3 +42,12 @@ img {
 .item--basket {
   align-self: end;
 }
+
+/*=============================
+  LAYOUT 2: FRIDGE
+==============================*/
+
+/* Overrides layout 1's columns: 6 equal columns, 3 per door */
+.grid--fridge {
+  grid-template-columns: repeat(6, 1fr);
+}
