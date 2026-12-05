@@ -1,0 +1,105 @@
+.block-one {
+  grid-area: block-one;
+  background-color: crimson;
+  width: 60px;
+}
+
+.block-two {
+  grid-area: block-two;
+  background-color: crimson;
+  width: 60px;
+}
+
+.block-three {
+  grid-area: block-three;
+  background-color: crimson;
+  width: 60px;
+}
+
+.block-four {
+  grid-area: block-four;
+  background-color: orange;
+  width: 60px;
+}
+
+.block-five {
+  grid-area: block-five;
+  background-color: orange;
+  width: 60px;
+}
+
+.block-six {
+  grid-area: block-six;
+  background-color: orange;
+  width: 60px;
+}
+
+.block-seven {
+  grid-area: block-seven;
+  background-color: yellow;
+  width: 60px;
+}
+
+.block-eight {
+  grid-area: block-eight;
+  background-color: yellow;
+  width: 60px;
+}
+
+.block-nine {
+  grid-area: block-nine;
+  background-color: yellow;
+  width: 60px;
+}
+
+.block-ten {
+  grid-area: block-ten;
+  background-color: green;
+  width: 60px;
+}
+
+.block-eleven {
+  grid-area: block-eleven;
+  background-color: green;
+  width: 60px;
+}
+
+.block-twelve {
+  grid-area: block-twelve;
+  background-color: green;
+  width: 60px;
+}
+
+.block-thirteen {
+  grid-area: block-thirteen;
+  background-color: blue;
+  width: 60px;
+}
+
+.block-fourteen {
+  grid-area: block-fourteen;
+  background-color: blue;
+  width: 60px;
+}
+
+.block-fifteen {
+  grid-area: block-fifteen;
+  background-color: blue;
+  width: 60px;
+}
+
+.container {
+  grid-template-rows: repeat(1, 1fr);
+  grid-template-columns: repeat(1, 1fr) repeat(2, 7fr) repeat(2, 80fr);
+  grid-gap: 10px;
+  display: grid;
+  padding: 80px;
+  grid-template-areas:
+    "block-one block-two block-three"
+    "block-four block-five block-six"
+    "block-seven block-eight block-nine"
+    "block-ten block-eleven block-twelve"
+    "block-thirteen block-fourteen block-fifteen";
+}
+
+/* 3 by 5 */
