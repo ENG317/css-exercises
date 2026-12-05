@@ -1,0 +1,41 @@
+.block-one {
+  grid-area: block-one;
+  background-color: crimson;
+}
+
+.block-two {
+  grid-area: block-two;
+  background-color: crimson;
+}
+
+.block-three {
+  grid-area: block-three;
+  background-color: yellow;
+}
+
+.block-four {
+  grid-area: block-four;
+  background-color: yellow;
+}
+
+.block-five {
+  grid-area: block-five;
+  background-color: green;
+}
+
+.block-six {
+  grid-area: block-six;
+  background-color: green;
+}
+
+.container {
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 5fr);
+  display: grid;
+  gap: 40px;
+  padding: 80px;
+  grid-template-areas:
+    "block-one block-two"
+    "block-three block-four"
+    "block-five block-six";
+}
