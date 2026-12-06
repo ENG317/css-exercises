@@ -1,0 +1,67 @@
+
+:root {
+  --headingColor: green;
+  --textColor: black;
+}
+
+h2 {
+  color: var(--headingColor);
+}
+
+p {
+  color: var(--textColor);
+}
+
+/*CSS for 1. Stepping Stones*/
+/*making the images as wide as container*/
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.stepping-stones {
+  display: flex; /*turns on flexbox*/
+  flex-direction: column; /*direction the content sits (up/down here)*/
+  align-items: flex-start;
+  gap: 2rem; /*space b/t text and image*/
+}
+
+.stone {
+  width: 35%;
+}
+
+.stone--text {
+  align-self: center;
+}
+
+.stone--end {
+  align-self: flex-end;
+}
+
+/*CSS for 2. Switching*/
+
+.row {
+  display: flex; /*turns on flexbox*/
+  align-items: center; /*cross axix*/
+  gap: 2rem; /*space b/t text and image*/
+  padding: 2rem; /*space inside row*/
+}
+
+.row__text,
+.row__image {
+  flex: 1; /*contents share the space equally in this case, the rows text and image*/
+}
+
+.row--reverse {
+  flex-direction: row-reverse; /*direction the content sits (side by side here) with 'row', 'reverse' used to flip order of row*/
+}
+
+.row--color {
+  background-color:pink
+}
+
+.bar {
+  display: flex;
+  justify-content: space-evenly; 
+  padding: 2rem;
+}
