@@ -21,10 +21,10 @@ body{
 .page-header{
   margin-bottom: 1.5rem;
 }
-/* Grid container this is needed to make two columns and rows*/ 
+/* Grid container this is needed to make two columns and rows side note I find it interesting how in python when you do put items in parentheses you also have to add spacing like (__,__,__,)*/ 
 .gallery-grid {
   display:grid; 
-  grid-template-columns: repeat(2, minmax(260px,1fr));
+  grid-template-columns: repeat(2, minmax( 260px, 1fr));
   gap:1.5rem; 
   align-items: start; 
 }
