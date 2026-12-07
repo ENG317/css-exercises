@@ -1,0 +1,103 @@
+
+body{
+  font-family:Georgia, 'Times New Roman';
+  padding: 32px 16px;
+}
+
+.page-wrapper {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+
+/* STEPPING STONES */
+
+.diagonal-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  grid-template-rows: auto auto auto;
+  gap: 24px;
+  align-items: center;
+}
+
+.stone-image-one{
+  grid-column: 1/2;
+  grid-row: 1/2;
+}
+
+.stone-image-two{
+  grid-column: 3/4;
+  grid-row:3/4;
+}
+
+.stone-text{
+  border: 2px solid black;
+  padding: 20px;
+  min-height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  grid-column: 2/3;
+  grid-row: 2/3;
+  line-height: 1;
+  color: black;
+}
+
+
+/* Switching it up */
+.alternating-grid {
+  border: none;
+}
+
+.grid-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-bottom: none;
+}
+
+.grid-row > div {
+  padding: 24px;
+}
+
+.grid-row > div:first-child {
+  border-right: none;
+}
+
+.content-cell h3 {
+  border-bottom: none;
+  padding-bottom: 8px;
+  margin-bottom: 16px;
+}
+
+.image-cell img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border: 2px solid #444;
+  display: block;
+}
+
+.highlighted {
+  background-color: #c47b0d;
+}
+
+.four-col-footer {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  background-color: transparent; 
+  padding: 8px; 
+}
+
+.col-item {
+  background-color: #c47b0d;     
+  border: 2px solid #efebed;     
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: #111;
+}
