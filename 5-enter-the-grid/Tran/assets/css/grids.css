@@ -1,4 +1,4 @@
-/* These are the general base color styles I choose*/
+/* These are the general base color styles I choose I did labelled this as text main because....*/
 :root {
 --text-main: #1a1a1a;
 }
@@ -39,7 +39,7 @@ body{
   gap:1.5rem; 
   align-items: start; 
 }
-/* The grid items */ 
+/* The grid items*/ 
 .grid-item{
   padding:1rem;
 }
@@ -47,7 +47,7 @@ body{
   margin: 0.75rem 0 0; 
   font-size: 1.1rem;
 }
-/* grid line placements */ 
+/* grid line placements which I learned from week 10 and 11 I decided to experiment a bit with the sizing to make the placeholders stay in place*/ 
 .item-a{
   grid-column: 1 / 2;
   grid-row: 1 / 2; 
