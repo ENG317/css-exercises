@@ -12,6 +12,17 @@ body{
   line-height: 1.5;
 /* in reference to the class in html aka global attribute page wrap*/ 
 }
+.wireframe-preview {
+  max-width: 480px;
+  margin-top: 1rem;
+  border: 1px solid #cccccc;
+}
+
+.wireframe-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
 .page-wrap {
   max-width: 900px;
   margin: 0 auto; 
@@ -52,7 +63,7 @@ body{
   grid-row: 2 / 3; 
 }
 
-/*Image wrapper and sizing*/ 
+/*helps with the Image wrapping and sizing I read up on media queries a bit*/ 
 .media-box {
   width: 100px;
 }
