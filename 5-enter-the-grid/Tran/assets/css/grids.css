@@ -46,10 +46,9 @@
   .media-box {
     max-width: 420px;
   }
-}/* These are the general base color styles I choose I did labelled this as text main to correlate back to html font color*/
-:root {
---text-main: black;
 }
+/* This is my style sheet for poster*/
+
 *{
   box-sizing: border-box;
 }
@@ -58,7 +57,7 @@ body{
   color: black
   font-family: 
   line-height: 1.5;
-/* in reference to the class in html aka global attribute page wrap margin top allows for the wireframe to sit comfortably*/ 
+/* in reference to the class in html aka global attribute page wrap margin top allows for the wireframe to sit comfortably I labeled as wireframe preview so this correlaties back to html .wireframe*/ 
 }
 .wireframe-preview {
   max-width: 480px;
