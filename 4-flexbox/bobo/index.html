@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flexbox CSS 4</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <main>
+    
+    <!-- 1. Stepping Stones section--> 
+     <section class ="stepping-stones">   
+      <h2> Stepping Stones </h2>     
+      <img class="stone"  src="https://placehold.co/600x400" alt="Start Image">
+      <div class="stone stone--text">
+        <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi omnis, animi neque officia praesentium dolor dolore perspiciatis mollitia ipsum error facere obcaecati tenetur reiciendis odio nihil dolorem dolorum quos exercitationem.</p>
+      </div>
+      <img class="stone stone--end" src="https://placehold.co/600x400" alt="End Image">
+    </section>
+   
+    <!--2. Switching section-->
+    <section class="switching">
+      
+      <div class="row"> <!--this will become flex container after edits in CSS-->
+        <div class="row__text"> <!--1st child, row__text makes sure the heading and the paragraph go together-->
+          <h2>Switching Heading 1</h2>
+          <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Repellendus, nemo! Nostrum qui adipisci iure nihil cum perferendis quos  ea unde temporibus voluptas, sunt maiores commodi sit fugiat atque quo expedita!</p>
+        </div>
+        <img class="row__image" src="https://placehold.co/600x400" alt="Image 1">
+      </div>
+      
+      <div class="row row--reverse row--color"> <!--this flips the image and text-->
+        <div class="row__text"> 
+          <h2>Switching Heading 2</h2>
+          <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Repellendus, nemo! Nostrum qui adipisci iure nihil cum perferendis quos ea unde temporibus voluptas, sunt maiores commodi sit fugiat atque quo expedita!</p>
+        </div>
+        <img class="row__image" src="https://placehold.co/600x400" alt="Image 2">
+      </div>
+
+      <div class="row">
+        <div class="row__text">
+          <h2>Switching Heading 3</h2>
+          <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Repellendus, nemo! Nostrum qui adipisci iure nihil cum perferendis quos ea unde temporibus voluptas, sunt maiores commodi sit fugiat atque quo expedita!</p>
+        </div>
+        <img class="row__image" src="https://placehold.co/600x400" alt="Image 3">
+      </div>
+
+      <div class="bar row--color">
+        <p class="bar__item">1</p>
+        <p class="bar__item">2</p>
+        <p class="bar__item">3</p>
+        <p class="bar__item">4</p>
+      </div>
+
+    </section>
+  </main>
+</body>
+</html>

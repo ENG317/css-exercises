@@ -1,0 +1,89 @@
+.flowone {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+
+.flowone h1 {
+  width: 100%;
+  font-size: 5rem;
+  font-weight: 500;
+  color: black;
+  text-align: left;
+}
+
+.flowone .flowimage:first-child {
+  align-self: flex-start;
+}
+
+.flowone .flowtext {
+  width: 25%;
+  align-self: center;
+  font-size: 2rem;
+  border: 1px solid black;
+}
+
+.flowone .flowimage:last-child {
+  align-self: flex-end;
+}
+
+.flowtwo {
+  width: 90%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.rowone {
+  display: flex;
+  border-top: 2px solid black;
+  border-bottom: 2px solid black;
+}
+
+.rowtwo{
+  display: flex;
+  background-color: rgb(255, 166, 0);
+}
+
+.rowthree {
+  display: flex;
+  border-top: 2px solid black;
+  border-bottom: 2px solid black;
+}
+
+.text {
+  width: 50%;
+  box-sizing: border-box;
+  padding: 2rem;
+  border: 1px solid black;
+}
+
+.image-block {
+  width: 50%;
+  box-sizing: border-box;
+  padding: 2rem;
+}
+
+.image-block img {
+  width: 100%;
+  display: block;
+}
+
+.footer {
+  display: flex;
+  width: 100%;
+  margin: 0 auto;
+  background-color: rgb(255, 166, 0);
+  border: 2px solid black;
+}
+
+.footer div {
+  flex: 1;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

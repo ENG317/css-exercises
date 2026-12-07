@@ -1,0 +1,35 @@
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(100px, 0.5fr)) minmax(min-content, 1fr) 1fr;
+    grid-template-rows: 1fr 1fr;
+    grid-auto-rows: auto;
+    gap: 15px;
+    height: 95vh;
+}
+
+.item {
+    border: 1px solid #333;
+    padding: 15px;
+    display: grid;
+    align-content: start;
+}
+
+/* Grid Lines & Areas */
+.left-top      { grid-column: 1 / 3; grid-row: 1 / 3; } /* Top 50% area */
+.left-bottom-1 { grid-column: 1 / 3; grid-row: 5 / 6; } /* Bottom 25% cell */
+.left-bottom-2 { grid-column: 1 / 3; grid-row: 6 / 7; } /* Bottom 25% cell */
+.middle        { grid-column: 3 / 4; grid-row: 1 / 7; } /* Full middle area */
+.right         { grid-column: 4 / 5; grid-row: 1 / 7; } /* Full right area */
+
+h2 { width: max-content; margin: 0 0 10px 0; }
+
+.layout-split-right {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: repeat(3, 1fr);
+}
+
+.left-full    { grid-column: 1 / 2; grid-row: 1 / 6; } /* Full left 50% column */
+.right-top    { grid-column: 2 / 3; grid-row: 1 / 4; } /* Right top box */
+.right-mid    { grid-column: 2 / 3; grid-row: 4 / 5; } /* Right middle box */
+.right-bottom { grid-column: 2 / 3; grid-row: 5 / 6; } /* Right bottom box */
