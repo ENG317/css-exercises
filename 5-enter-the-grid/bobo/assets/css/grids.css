@@ -13,7 +13,6 @@ img {
 
 /*above have to include repeat or else the line items will all stay vertical*/
 
-
 .frame--wide, 
 .frame--5 {
   align-self: end;
@@ -31,5 +30,7 @@ img {
   padding: 1rem;
   background-color: pink;
 }
+
+/*Layout 2 - Drawers*/
 
 
