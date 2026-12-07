@@ -23,3 +23,13 @@
 .right         { grid-column: 4 / 5; grid-row: 1 / 7; } /* Full right area */
 
 h2 { width: max-content; margin: 0 0 10px 0; }
+
+.layout-split-right {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: repeat(3, 1fr);
+}
+
+.left-full    { grid-column: 1 / 2; grid-row: 1 / 6; } /* Full left 50% column */
+.right-top    { grid-column: 2 / 3; grid-row: 1 / 4; } /* Right top box */
+.right-mid    { grid-column: 2 / 3; grid-row: 4 / 5; } /* Right middle box */
+.right-bottom { grid-column: 2 / 3; grid-row: 5 / 6; } /* Right bottom box */
