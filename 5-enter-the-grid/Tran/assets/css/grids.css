@@ -4,7 +4,7 @@
   grid-template-columns: repeat(2, minmax(260px, 1fr));
   gap: 1.5rem;
 }
-/*this time around using grid is much better than flexbox*/
+/*this time around using grid is much better than flexbox I originally thought of adding overlay which is what grid is better at so I went with grid*/
 
 .pc-card {
   padding: 1rem;
@@ -16,7 +16,7 @@
   grid-column: 1 / 3;
 }
 
-/*this one is for the Description that  spans two rows on the left */
+/*this one is for the Description that  spans two rows on the left. By spliting the images into a grid I get a far more accurate layout than with flexbox*/
 .pc-left {
   grid-column: 1 / 2;
   grid-row: 2 / 4;
@@ -46,7 +46,7 @@
   .media-box {
     max-width: 420px;
   }
-}/* These are the general base color styles I choose I did labelled this as text main to correlate back to html*/
+}/* These are the general base color styles I choose I did labelled this as text main to correlate back to html font color*/
 :root {
 --text-main: black;
 }
