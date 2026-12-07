@@ -35,6 +35,7 @@ img {
 .box {
   display: grid;
   grid-template-columns: minmax(200px, 1fr) 2fr;
+  gap: 0.5rem;
 } /*2 fr makes the bigger section (main) twice the size of the little side sections*/
 
 .drawer--top {
@@ -45,4 +46,19 @@ img {
 .main {
   grid-column: 2/3;
   grid-row: 2/5;
+}
+
+.drawer,
+.main {
+  background-color:azure;
+  border: 2px solid black;
+  border-radius: 2px;
+  padding: 1rem;
+  display: grid;
+  align-content: center;
+}
+
+.door {
+  display: block;
+  padding: 0;
 }
