@@ -34,30 +34,26 @@ h1 {
   padding: 15px;
   background-color: lightblue;
   text-align: center;
-}
 
-.step-one {
-  align-self: flex-start;
-}
+  /* LINDGREN:
+    - CSS Nesting is preferred.
+    - See how we just need simple alignment--not padding/margins.
+    - Also, you never need to use default properties like 'flex-start', unless you need to revert something shanged.
+  */
+  &.step-one {
+    /* align-self: flex-start; */
+  }
 
-.step-two {
-  align-self: flex-start;
-  margin-left: 30px;
-}
+  &.step-two {
+    align-self: center;
+    /* margin-left: 30px; */
+  }
 
-.step-three {
-  align-self: flex-start;
-  margin-left: 60px;
-}
+  &.step-three {
+    align-self: flex-end;
+    /* margin-left: 60px; */
+  }
 
-.step-four {
-  align-self: flex-start;
-  margin-left: 90px;
-}
-
-.step-five {
-  align-self: flex-start;
-  margin-left: 120px;
 }
 
 /* DESIGN 2: SWITCHING IT UP */
