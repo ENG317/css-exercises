@@ -1,0 +1,20 @@
+/*Layout 1 - Frames*/
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.frames {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(250px, 1fr));
+  gap: 3rem;
+  justify-items: center;
+}
+/*above have to include repeat or else the line items will all stay vertical*/
+
+.frame {
+  border: 4px solid gold;
+  padding: 1rem;
+  background-color: pink;
+}
