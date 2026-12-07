@@ -1,0 +1,78 @@
+/*Layout 1 - Frames*/
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.frames {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(250px, 1fr));
+  gap: 3rem;
+  justify-items: center;
+}
+
+/*above have to include repeat or else the line items will all stay vertical*/
+
+.frame--wide, 
+.frame--5 {
+  align-self: end;
+  margin-top: 4rem;
+}
+
+.frame--narrow, 
+.frame--6 {
+  align-self: start;
+  margin-bottom: 4rem;
+}
+
+.frame {
+  border: 4px solid gold;
+  padding: 1rem;
+  background-color: pink;
+}
+
+/*Layout 2 - Drawers*/
+.box {
+  display: grid;
+  grid-template-columns: minmax(200px, 1fr) 2fr;
+  grid-template-rows: min-content repeat (3, 1fr);
+  gap: 0.5rem;
+} /*2 fr makes the bigger section (main) twice the size of the little side sections*/
+
+.drawer--top {
+  grid-column: 1/3; /*makes it so that the item starts at line 1 and goes to 3*/
+  text-align: center;
+}
+
+.main {
+  grid-column: 2/3;
+  grid-row: 2/5;
+}
+
+.drawer,
+.main {
+  background-color:azure;
+  border: 2px solid black;
+  border-radius: 2px;
+  padding: 1rem;
+  display: grid;
+  place-items: center;
+  align-content: center;
+}
+
+.main {
+  display: block;
+  padding: 0;
+}
+
+.main img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+
+
+
+

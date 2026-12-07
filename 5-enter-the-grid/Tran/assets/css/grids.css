@@ -1,0 +1,129 @@
+/* two-Column Postcard Grid */
+.postcard-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+/*this time around using grid is much better than flexbox I originally thought of adding overlay which is what grid is better at so I went with grid*/
+
+.pc-card {
+  padding: 1rem;
+  border: 1px solid white;
+}
+
+/* Row 1: Top banner spans across both columns decided to name this pc to stand for post card and the seperation between banner and card */
+.pc-banner {
+  grid-column: 1 / 3;
+}
+
+/*this one is for the Description that  spans two rows on the left. By spliting the images into a grid I get a far more accurate layout than with flexbox*/
+.pc-left {
+  grid-column: 1 / 2;
+  grid-row: 2 / 4;
+}
+
+/* Row 2 Right this is for the Stamp box at top right */
+.pc-stamp {
+  grid-column: 2 / 3;
+  grid-row: 2 / 3;
+  justify-self: end;
+}
+
+/* Row 3 Right: this is for the POST CARD label that is located below stamp */
+.pc-right {
+  grid-column: 2 / 3;
+  grid-row: 3 / 4;
+}
+
+/* these are just to keep the Respective images in check when media quieres is added will allow for flexibility*/ 
+.pc-image img,
+.pc-stamp-img img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+@media (min-width: 1024px) {
+  .media-box {
+    max-width: 420px;
+  }
+}
+/* This is my style sheet for poster*/
+
+*{
+  box-sizing: border-box;
+}
+body:{
+  margin:0; 
+  color: black
+  font-family: 
+  line-height: 1.5;
+/* in reference to the class in html aka global attribute page wrap margin top allows for the wireframe to sit comfortably I labeled as wireframe preview so this correlaties back to html .wireframe*/ 
+}
+.wireframe-preview {
+  max-width: 480px;
+  margin-top: 1rem;
+  border: 1px solid pink;
+}
+
+.wireframe-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.page-wrap {
+  max-width: 900px;
+  margin: 0 auto; 
+  padding: 2rem 1.25rem;
+}
+
+.page-header{
+  margin-bottom: 1.5rem;
+}
+/* margin bottom is needed because else it would be set to 0 however by setting bottom to 1.5rem allows for more space */
+
+ /*Grid container this is needed to make two columns and rows side note I find it interesting how in python when you do put items in parentheses you also have to add spacing like (__,__,__,)*/ 
+.gallery-grid {
+  display:grid; 
+  grid-template-columns: repeat(2, minmax( 260px, 1fr));
+  gap:1.5rem; 
+  align-items: start; 
+}
+/* The grid items*/ 
+.grid-item{
+  padding:1rem;
+}
+.grid-item h2 { 
+  margin: 0.75rem 0 0; 
+  font-size: 1.1rem;
+}
+/* grid line placements which I learned from week 10 and 11 I decided to experiment a bit with the sizing to make the placeholders stay in place*/ 
+.item-a{
+  grid-column: 1 / 2;
+  grid-row: 1 / 2; 
+}
+
+.item-m { 
+  grid-column: 2 / 3;
+  grid-row: 1 / 3; 
+  margin-top: 4rem; 
+}
+.item-r { 
+  grid-column: 1 / 2;
+  grid-row: 2 / 3; 
+}
+
+/*helps with the Image wrapping and sizing I read up on media queries a bit and decided to name this .media so I remembered the purpose of this container is to hold but also allow for flexibility*/ 
+.media-box {
+  width: 100px;
+}
+
+.media-box img {
+  display: block;
+  width: 100%;
+  height: auto; 
+}
+@media (min-width: 1024px) {
+  .media-box {
+    max-width: 420px;
+  }
+}

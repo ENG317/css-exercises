@@ -1,0 +1,79 @@
+/*=============================
+  GENERAL
+==============================*/
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/*=============================
+  LAYOUT 1: ENTERTAINMENT CENTER
+==============================*/
+
+/* Grid container: 3 columns, the shelves wide and the basket narrow */
+.grid {
+  display: grid;
+  grid-template-columns: 2fr 2fr 1fr;
+  gap: 16px;
+}
+
+/* All grid items */
+.item {
+  border: 2px solid #555;
+  padding: 12px;
+}
+
+/* TV and tabletop span from the first line to the last */
+.item--tv,
+.item--tabletop {
+  grid-column: 1 / -1;
+}
+
+/* Alignment and image sizing */
+.item--finger img {
+  width: 80px;
+}
+
+.item--tv img {
+  margin: 0 auto;
+}
+
+.item--basket {
+  align-self: end;
+}
+
+/*=============================
+  LAYOUT 2: FRIDGE
+==============================*/
+
+/* Overrides layout 1's columns: 6 equal columns, 3 per door */
+.grid--fridge {
+  grid-template-columns: repeat(6, 1fr);
+}
+
+/* Left door: columns 1 to 3 */
+.item--wb-left   { grid-column: 1 / 4; grid-row: 1; }
+.item--magnet    { grid-column: 1 / 2; grid-row: 2; }
+.item--cards     { grid-column: 2 / 4; grid-row: 2; }
+.item--coupons   { grid-column: 1 / 4; grid-row: 3; }
+.item--dispenser { grid-column: 1 / 4; grid-row: 4; }
+
+/* Right door: columns 4 to 6 */
+.item--schedule  { grid-column: 4 / 7; grid-row: 1; }
+.item--wb-right  { grid-column: 4 / 6; grid-row: 2; }
+.item--markers   { grid-column: 6 / 7; grid-row: 2; }
+.item--newspaper { grid-column: 4 / 7; grid-row: 3 / 5; }
+
+/* Give the big dark dispenser some height */
+.item--dispenser {
+  min-height: 180px;
+}
+
+/* Center the text inside the small boxes */
+.item--magnet,
+.item--markers {
+  display: grid;
+  place-items: center;
+  text-align: center;
+}
