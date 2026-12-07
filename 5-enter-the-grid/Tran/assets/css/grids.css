@@ -10,7 +10,7 @@ body{
   color: black
   font-family: 
   line-height: 1.5;
-/* in reference to the class in html aka global attribute page wrap*/ 
+/* in reference to the class in html aka global attribute page wrap margin top allows for the wireframe to sit comfortably*/ 
 }
 .wireframe-preview {
   max-width: 480px;
@@ -32,7 +32,9 @@ body{
 .page-header{
   margin-bottom: 1.5rem;
 }
-/* Grid container this is needed to make two columns and rows side note I find it interesting how in python when you do put items in parentheses you also have to add spacing like (__,__,__,)*/ 
+/* margin bottom is needed because else it would be set to 0 however by setting bottom to 1.5rem allows for more space */
+
+ /*Grid container this is needed to make two columns and rows side note I find it interesting how in python when you do put items in parentheses you also have to add spacing like (__,__,__,)*/ 
 .gallery-grid {
   display:grid; 
   grid-template-columns: repeat(2, minmax( 260px, 1fr));
@@ -63,7 +65,7 @@ body{
   grid-row: 2 / 3; 
 }
 
-/*helps with the Image wrapping and sizing I read up on media queries a bit*/ 
+/*helps with the Image wrapping and sizing I read up on media queries a bit and decided to name this .media so I remembered the purpose of this container is to hold but also allow for flexibility*/ 
 .media-box {
   width: 100px;
 }
@@ -72,4 +74,9 @@ body{
   display: block;
   width: 100%;
   height: auto; 
+}
+@media (min-width: 1024px) {
+  .media-box {
+    max-width: 420px;
+  }
 }
