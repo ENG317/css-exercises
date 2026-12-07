@@ -4,10 +4,11 @@
   grid-template-columns: repeat(2, minmax(260px, 1fr));
   gap: 1.5rem;
 }
+/*this time around using grid is much better than flexbox*/
 
 .pc-card {
   padding: 1rem;
-  border: 1px solid #cccccc;
+  border: 1px solid white;
 }
 
 /* Row 1: Top banner spans across both columns decided to name this pc to stand for post card and the seperation between banner and card */
@@ -34,10 +35,15 @@
   grid-row: 3 / 4;
 }
 
-/* these are just to keep the Respective images in check when media quieres is added*/
+/* these are just to keep the Respective images in check when media quieres is added will allow for flexibility*/ 
 .pc-image img,
 .pc-stamp-img img {
   display: block;
   width: 100%;
   height: auto;
+}
+@media (min-width: 1024px) {
+  .media-box {
+    max-width: 420px;
+  }
 }
