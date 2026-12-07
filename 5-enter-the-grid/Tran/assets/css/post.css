@@ -1,4 +1,4 @@
-/* Simple 2-Column Postcard Grid */
+/* two-Column Postcard Grid */
 .postcard-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(260px, 1fr));
