@@ -34,5 +34,15 @@ img {
 /*Layout 2 - Drawers*/
 .box {
   display: grid;
+  grid-template-columns: minmax(200px, 1fr) 2fr;
+} /*2 fr makes the bigger section (main) twice the size of the little side sections*/
+
+.drawer--top {
+  grid-column: 1/3; /*makes it so that the item starts at line 1 and goes to 3*/
+  text-align: center;
 }
 
+.main {
+  grid-column: 2/3;
+  grid-row: 2/5;
+}
