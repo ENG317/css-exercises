@@ -1,0 +1,104 @@
+/* =========================================
+   LAYOUT 2: NYC Postcard Grid (postcard.html)
+   ========================================= */
+
+.postcard-grid {
+  display: grid;
+  /* 3 explicit columns: wide description, narrow divider, right stamp/address column */
+  grid-template-columns: minmax(260px, 1.4fr) max-content minmax(200px, 1fr);
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.pc-item {
+  padding: 0.75rem;
+  border: 1px dashed #888888;
+}
+
+.pc-item h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.05rem;
+}
+
+.pc-item p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+/* Row 1: Front of postcard spans across all 3 column tracks */
+.pc-front {
+  grid-column: 1 / -1;
+  grid-row: 1 / 2;
+}
+
+/* Grid-based text overlay on the front banner */
+.pc-media-banner {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr;
+  width: 100%;
+}
+
+.pc-media-banner img {
+  grid-area: 1 / 1;
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.pc-banner-title {
+  grid-area: 1 / 1;
+  align-self: end;
+  justify-self: start;
+  margin: 0.75rem;
+  padding: 0.35rem 0.65rem;
+  background-color: rgba(26, 26, 26, 0.8);
+  color: #ffffff;
+}
+
+/* Bottom-left text spans both back rows in Column 1 */
+.pc-description {
+  grid-column: 1 / 2;
+  grid-row: 2 / 4;
+}
+
+/* Center vertical publication line spans both back rows in Column 2 */
+.pc-divider {
+  grid-column: 2 / 3;
+  grid-row: 2 / 4;
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  writing-mode: vertical-rl;
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  border-left: 1px solid #444444;
+  border-right: none;
+  border-top: none;
+  border-bottom: none;
+}
+
+/* Top-right stamp box in Column 3, Row 2 */
+.pc-stamp {
+  grid-column: 3 / 4;
+  grid-row: 2 / 3;
+  justify-self: end;
+}
+
+.pc-media-stamp {
+  width: 120px;
+}
+
+.pc-media-stamp img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Bottom-right POST CARD block in Column 3, Row 3 */
+.pc-address {
+  grid-column: 3 / 4;
+  grid-row: 3 / 4;
+  align-self: center;
+}

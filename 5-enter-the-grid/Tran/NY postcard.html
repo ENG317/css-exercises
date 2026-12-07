@@ -1,11 +1,67 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NYC Postcard Grid Wireframe</title>
+  <link rel="stylesheet" href="assets/css/grids.css" />
 </head>
 <body>
-  
+  <main class="page-wrap">
+    <header class="page-header">
+      <h1>NYC Postcard Grid Wireframe</h1>
+      <div class="wireframe-preview">
+        <img
+          src="assets/css/new_york_wireframe.jpg"
+          alt="Reference photo of vintage New York City postcard front and back"
+        />
+      </div>
+    </header>
+
+    <!-- Grid Container (5 direct child grid items) -->
+    <section class="postcard-grid" aria-label="New York postcard grid layout">
+      <!-- Item 1: Full-width Postcard Front Banner -->
+      <article class="pc-item pc-front">
+        <div class="pc-media-banner">
+          <img
+            src="https://placehold.co/900x360/e85d2a/fff3d6?text=Greetings+from+NEW+YORK+CITY+(900x360)"
+            alt="Placeholder banner representing the postcard front artwork"
+          />
+          <h2 class="pc-banner-title">Greetings from New York City</h2>
+        </div>
+      </article>
+
+      <!-- Item 2: Bottom-left descriptive text block -->
+      <article class="pc-item pc-description">
+        <h2>New York City</h2>
+        <p>
+          New York City has a population of over 7,500,000 people and is known
+          everywhere as the "Sky-scraper City." Radio City, the Empire State
+          Building, and the Chrysler Building form an integral part of the skyline.
+        </p>
+      </article>
+
+      <!-- Item 3: Center vertical divider column -->
+      <div class="pc-item pc-divider" aria-hidden="true">
+        <span>A "Colourpicture" Publication, Boston 15, Mass.</span>
+      </div>
+
+      <!-- Item 4: Top-right Stamp Box -->
+      <article class="pc-item pc-stamp">
+        <div class="pc-media-stamp">
+          <img
+            src="https://placehold.co/140x160/f7eedc/2b3a67?text=PLACE+STAMP+HERE"
+            alt="Placeholder box for postage stamp"
+          />
+        </div>
+      </article>
+
+      <!-- Item 5: Lower-right Post Card title & address area -->
+      <article class="pc-item pc-address">
+        <h2>POST CARD</h2>
+        <p>Recipient &amp; Address Lines</p>
+      </article>
+    </section>
+  </main>
 </body>
 </html>
