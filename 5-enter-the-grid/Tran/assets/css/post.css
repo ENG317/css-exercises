@@ -1,104 +1,43 @@
-/* =========================================
-   LAYOUT 2: NYC Postcard Grid (postcard.html)
-   ========================================= */
-
+/* Simple 2-Column Postcard Grid */
 .postcard-grid {
   display: grid;
-  /* 3 explicit columns: wide description, narrow divider, right stamp/address column */
-  grid-template-columns: minmax(260px, 1.4fr) max-content minmax(200px, 1fr);
-  gap: 1.25rem;
-  align-items: start;
+  grid-template-columns: repeat(2, minmax(260px, 1fr));
+  gap: 1.5rem;
 }
 
-.pc-item {
-  padding: 0.75rem;
-  border: 1px dashed #888888;
+.pc-card {
+  padding: 1rem;
+  border: 1px solid #cccccc;
 }
 
-.pc-item h2 {
-  margin: 0 0 0.5rem;
-  font-size: 1.05rem;
+/* Row 1: Top banner spans across both columns decided to name this pc to stand for post card and the seperation between banner and card */
+.pc-banner {
+  grid-column: 1 / 3;
 }
 
-.pc-item p {
-  margin: 0;
-  font-size: 0.9rem;
-}
-
-/* Row 1: Front of postcard spans across all 3 column tracks */
-.pc-front {
-  grid-column: 1 / -1;
-  grid-row: 1 / 2;
-}
-
-/* Grid-based text overlay on the front banner */
-.pc-media-banner {
-  display: grid;
-  grid-template-columns: 1fr;
-  grid-template-rows: 1fr;
-  width: 100%;
-}
-
-.pc-media-banner img {
-  grid-area: 1 / 1;
-  display: block;
-  width: 100%;
-  height: auto;
-}
-
-.pc-banner-title {
-  grid-area: 1 / 1;
-  align-self: end;
-  justify-self: start;
-  margin: 0.75rem;
-  padding: 0.35rem 0.65rem;
-  background-color: rgba(26, 26, 26, 0.8);
-  color: #ffffff;
-}
-
-/* Bottom-left text spans both back rows in Column 1 */
-.pc-description {
+/*this one is for the Description that  spans two rows on the left */
+.pc-left {
   grid-column: 1 / 2;
   grid-row: 2 / 4;
 }
 
-/* Center vertical publication line spans both back rows in Column 2 */
-.pc-divider {
-  grid-column: 2 / 3;
-  grid-row: 2 / 4;
-  align-self: stretch;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  writing-mode: vertical-rl;
-  font-size: 0.75rem;
-  letter-spacing: 0.04em;
-  border-left: 1px solid #444444;
-  border-right: none;
-  border-top: none;
-  border-bottom: none;
-}
-
-/* Top-right stamp box in Column 3, Row 2 */
+/* Row 2 Right this is for the Stamp box at top right */
 .pc-stamp {
-  grid-column: 3 / 4;
+  grid-column: 2 / 3;
   grid-row: 2 / 3;
   justify-self: end;
 }
 
-.pc-media-stamp {
-  width: 120px;
+/* Row 3 Right: this is for the POST CARD label that is located below stamp */
+.pc-right {
+  grid-column: 2 / 3;
+  grid-row: 3 / 4;
 }
 
-.pc-media-stamp img {
+/* these are just to keep the Respective images in check when media quieres is added*/
+.pc-image img,
+.pc-stamp-img img {
   display: block;
   width: 100%;
   height: auto;
-}
-
-/* Bottom-right POST CARD block in Column 3, Row 3 */
-.pc-address {
-  grid-column: 3 / 4;
-  grid-row: 3 / 4;
-  align-self: center;
 }
