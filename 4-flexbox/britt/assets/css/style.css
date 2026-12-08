@@ -1,9 +1,16 @@
+/* LINDGREN: New img default that we can overwrite */
+img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
 /* Wireframe 1 */
 
 .wireframe-one {
   display: flex;
   flex-direction: column;
-  width: 50%
+  /* width: 50%; */
   margin: 0 auto;
   padding: 2rem;
 }
@@ -29,41 +36,36 @@
   display: flex;
   flex-direction: column;
   width: 100%;
-margin: 0 auto;
+  margin: 0 auto;
 }
 
-/* Section 1 */
-.section-one {
+/* LINDGREN: Example of one solution, based on your working code thus far. Note how I bundled your image/text relations in the HTML to create a flex row pattern to reuse */
+.flex__row {
   display: flex;
-  border-top: 2px solid;
-  border-bottom: 2px solid;
+
+  & > .content__container,
+  & > .img__container {
+    flex: 1 1 45%;
+  }
 }
 
 /* Section 2 */
 .section-two {
-  display: flex;
   border-top: 2px solid;
   border-bottom: 2px solid;
 }
 
 /* Section 3 */
 .section-three {
-  display: flex;
   border-top: 2px solid;
   border-bottom: 2px solid;
 }
 
 /* Images */
-.image-block {
-  width: 175%;
+/* .image-block {
   box-sizing: border-box;
   padding: 2rem;
-}
-
-.image-block img {
-  width: 100%;
-  display: block;
-}
+} */
 
 .image-other-side {
   width: 85%;

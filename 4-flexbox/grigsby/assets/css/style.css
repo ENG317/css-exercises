@@ -17,7 +17,7 @@ body {
     display: flex;
     flex-direction: column;
     gap: 20px;
-    align-items: flex-start;
+    /* align-items: flex-start; */
 }
 
 .step {
@@ -30,20 +30,22 @@ body {
     align-items: center;
     font-size: 24px;
     font-weight: bold;
-}
 
-/* Position each step progressively lower */
+    /* Position each step progressively lower */
 
-.step:nth-child(1) {
-    margin-left: 0;
-}
+    /* LINDGREN
+      - Use CSS nesting
+      - Use flex alignments, rather than margins
+    */
+    &.step:nth-child(2) {
+      align-self: center;
+      /* margin-left: 150px; */
+    }
 
-.step:nth-child(2) {
-    margin-left: 150px;
-}
-
-.step:nth-child(3) {
-    margin-left: 300px;
+    &.step:nth-child(3) {
+      align-self: flex-end;
+      /* margin-left: 300px; */
+    }
 }
 
 
