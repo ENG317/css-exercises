@@ -1,3 +1,5 @@
+/* poster wall- design 1 */
+
 .poster-wall {
   display: grid;
   grid-template-columns: 1fr 1.5fr 1fr 1.5fr;
@@ -43,4 +45,49 @@
 .poster-8 img {
   max-width: 100%;
   height: auto;
+}
+
+/* cubism- design 2 */
+
+header {
+  text-align: center;
+  padding: 20px;
+}
+
+header h1 {
+  font-size: 36px;
+  font-weight: 800;
+}
+
+header h2 {
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+  gap: 20px;
+  padding: 20px;
+  justify-items: center;
+  align-items: center;
+}
+
+.gallery img {
+  display: block;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+}
+
+.small {
+  width: 50%;
+}
+
+.medium {
+  width: 75%;
+}
+
+.large {
+  width: 100%;
 }
