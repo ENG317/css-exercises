@@ -4,9 +4,15 @@
   display: grid;
   grid-template-columns: 1fr 1.5fr 1fr 1.5fr;
   gap: 40px;
-  align-items: start;
-}
+  /* align-items: start; */
 
+  /* LINDGREN: NOTE: Whenever you are repeating yourself, isolate the pattern and write it once instead. */
+  & img {
+    width: 100%;
+    height: auto;
+  }
+}
+/*
 .poster-1 img {
   max-width: 100%;
   height: auto;
@@ -45,6 +51,9 @@
 .poster-8 img {
   max-width: 100%;
   height: auto;
+} */
+
+/* LINDGREN: Second design needed. */
 }
 
 /* cubism- design 2 */

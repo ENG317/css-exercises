@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Intro to Flexbox</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <main>
+    <section class="stepping-stones">
+  <h2>1. Stepping Stones</h2>
+  <div class="steps">
+    <img class="step step--left" src="https://placehold.co/300x200?text=Image+1" width="300" height="200" alt="">
+<div class="step step--center">
+  <p>Lorem, ipsum dolor. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+</div>
+<img class="step step--right" src="https://placehold.co/300x200?text=Image+2" width="300" height="200" alt="">
+  </div>
+</section>
+
+<section class="switching">
+
+  <!-- Row 1: text left, image right -->
+  <div class="row">
+    <div class="row__text">
+      <h2>First Row</h2>
+      <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Sapiente vel deleniti blanditiis impedit asperiores veniam pariatur, architecto corrupti in numquam amet. Impedit iure, optio veniam illum unde laudantium labore debitis?</p>
+    </div>
+    <div class="row__image">
+      <img src="https://placehold.co/400x250?text=Image+A" width="400" height="250" alt="">
+    </div>
+  </div>
+
+  <!-- Row 2: image left, text right (flipped by CSS) -->
+  <div class="row row--reverse row--color">
+    <div class="row__text">
+      <h2>Second Row</h2>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Velit saepe nobis nihil! Perspiciatis quae reiciendis debitis repudiandae dolore molestias iste, sit beatae rem laborum consequuntur, suscipit quidem aspernatur cum. Facere?</p>
+    </div>
+    <div class="row__image">
+      <img src="https://placehold.co/400x250?text=Image+B" width="400" height="250" alt="">
+    </div>
+  </div>
+
+  <!-- Row 3: text left, image right -->
+  <div class="row">
+    <div class="row__text">
+      <h2>Third Row</h2>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Velit saepe nobis nihil! Perspiciatis quae reiciendis debitis repudiandae dolore molestias iste, sit beatae rem laborum consequuntur, suscipit quidem aspernatur cum. Facere?</p>
+    </div>
+    <div class="row__image">
+      <img src="https://placehold.co/400x250?text=Image+C" width="400" height="250" alt="">
+    </div>
+  </div>
+
+  <!-- Row 4: four equal items -->
+  <div class="row row--color row--footer">
+    <div>One</div>
+    <div>Two</div>
+    <div>Three</div>
+    <div>Four</div>
+  </div>
+
+</section>
+  </main>
+</body>
+</html>
