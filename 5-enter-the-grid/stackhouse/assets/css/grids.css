@@ -1,0 +1,38 @@
+.h1{
+  text-align: center;
+}
+
+.Artwork{
+  display: grid;
+  grid-template-columns: repeat(1fr, 1fr, 1fr);
+  grid-template-rows: auto auto auto;
+  gap:none;
+}
+
+.art-one{
+  grid-column: 1/2;
+  grid-row: 1/2;
+}
+
+.text{
+  writing-mode: vertical-lr;
+  text-orientation: upright;
+  grid-column: 0.01;
+  grid-row: 1/2;
+  text-align: center;
+  font-family:'Gill Sans';
+  color: #d1ca86;
+  gap: none;
+}
+
+.art-three{
+  grid-column: 3/4;
+  grid-row: 1/2;
+}
+
+.art-five{
+  grid-column: 4/8;
+  grid-row:1/2;
+}
+
+

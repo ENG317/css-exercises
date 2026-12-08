@@ -1,0 +1,43 @@
+.h1{
+  text-align: center;
+  font-family: 'Lucida Sans';
+  color:pink;
+}
+.h2{
+  text-align: center;
+  font-family: 'Lucida Sans';
+  color:pink;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  box-sizing: border-box; 
+  border: 10px solid pink;
+  padding: 20px;
+}
+
+.three-images {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: none;
+  background-color: transparent; 
+  padding: 8px; 
+  place-items: center;
+  width:100%;
+  height: 100%;
+  text-align: center;
+}
+
+.small-text{
+  list-style-position: inside;
+  width: 100%;
+  height: 100%;
+  border: 2px solid pink;
+}
+
+.big-text {
+  grid-column: span 2;
+  border: 2px solid pink;
+  height: 100%;
+}
