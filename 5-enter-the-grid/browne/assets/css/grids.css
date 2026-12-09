@@ -1,54 +1,58 @@
+/* poster wall- design 1 */
+
 .poster-wall {
   display: grid;
   grid-template-columns: 1fr 1.5fr 1fr 1.5fr;
   gap: 40px;
-  /* align-items: start; */
+  align-items: start;
 
-  /* LINDGREN: NOTE: Whenever you are repeating yourself, isolate the pattern and write it once instead. */
   & img {
     width: 100%;
     height: auto;
   }
 }
-/*
-.poster-1 img {
-  max-width: 100%;
-  height: auto;
+
+/* cubism- design 2 */
+
+header {
+  text-align: center;
+  padding: 20px;
 }
 
-.poster-2 img {
-  max-width: 100%;
-  height: auto;
+header h1 {
+  font-size: 36px;
+  font-weight: 800;
 }
 
-.poster-3 img {
-  max-width: 100%;
-  height: auto;
+header h2 {
+  font-size: 20px;
+  font-weight: 400;
 }
 
-.poster-4 img {
-  max-width: 100%;
-  height: auto;
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+  gap: 20px;
+  padding: 20px;
+  justify-items: center;
+  align-items: center;
 }
 
-.poster-5 img {
-  max-width: 100%;
-  height: auto;
+.gallery img {
+  display: block;
+  aspect-ratio: 1/1;
+  object-fit: cover;
 }
 
-.poster-6 img {
-  max-width: 100%;
-  height: auto;
+.small {
+  width: 50%;
 }
 
-.poster-7 img {
-  max-width: 100%;
-  height: auto;
+.medium {
+  width: 75%;
 }
 
-.poster-8 img {
-  max-width: 100%;
-  height: auto;
-} */
-
-/* LINDGREN: Second design needed. */
+.large {
+  width: 100%;
+}
